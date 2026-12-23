@@ -105,3 +105,59 @@ document.getElementById("scopeBtn").addEventListener("click", function () {
         "<br><strong>Lexical Scope:</strong> Inner function accessed outer variable.";
 
 });
+// ===================================
+// 2. JAVASCRIPT FUNCTIONS
+// ===================================
+
+// Function Declaration
+function showDeclaration() {
+
+    document.getElementById("functionOutput").innerHTML =
+        "Function Declaration: Welcome to Campus Food Court!";
+
+}
+
+// Function Expression
+let showExpression = function() {
+
+    document.getElementById("functionOutput").innerHTML =
+        "Function Expression: Enjoy your favourite food!";
+
+};
+
+// Arrow Function
+let showArrow = () => {
+
+    document.getElementById("functionOutput").innerHTML =
+        "Arrow Function: Good food, great campus vibes!";
+
+};
+
+// Anonymous Function
+let showAnonymous = function() {
+
+    document.getElementById("functionOutput").innerHTML =
+        "Anonymous Function: Thank you for visiting!";
+
+};
+
+// IIFE Function
+(function() {
+
+    console.log("IIFE executed automatically!");
+
+})();
+document.getElementById("declarationBtn").addEventListener("click", showDeclaration);
+
+document.getElementById("expressionBtn").addEventListener("click", showExpression);
+
+document.getElementById("arrowBtn").addEventListener("click", showArrow);
+
+document.getElementById("anonymousBtn").addEventListener("click", showAnonymous);
+
+document.getElementById("iifeBtn").addEventListener("click", function() {
+
+    document.getElementById("functionOutput").innerHTML =
+        "IIFE: Immediately Invoked Function Expression!";
+
+});
