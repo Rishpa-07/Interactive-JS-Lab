@@ -1,0 +1,425 @@
+
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Baloo+2:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff6df;
+    color: #292929;
+}
+
+/* HEADER */
+
+header {
+    background-color: #1557a6;
+    padding: 25px 35px;
+    border-bottom: 7px solid #292929;
+}
+
+.logo {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: #ffd23f;
+    text-shadow: 3px 3px #e63946;
+}
+
+.header-tagline {
+    color: white;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+nav a {
+    display: inline-block;
+    padding: 10px 24px 10px 16px;
+
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+
+    text-decoration: none;
+    color: white;
+
+    background-color: #e63946;
+
+    border: 2px solid #292929;
+
+    clip-path: polygon(
+        0 0,
+        85% 0,
+        100% 50%,
+        85% 100%,
+        0 100%,
+        12% 50%
+    );
+
+    transition: 0.3s;
+}
+
+nav a:nth-child(2) {
+    background-color: #ffd23f;
+    color: #292929;
+}
+
+nav a:nth-child(3) {
+    background-color: #168aad;
+}
+
+nav a:nth-child(4) {
+    background-color: #16865b;
+}
+
+nav a:nth-child(5) {
+    background-color: #e63946;
+}
+
+nav a:nth-child(6) {
+    background-color: #ffd23f;
+    color: #292929;
+}
+
+nav a:nth-child(7) {
+    background-color: #168aad;
+}
+
+nav a:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.15);
+}
+
+/* HOME SECTION */
+
+.hero {
+    min-height: 480px;
+
+    background-color: #168aad;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 60px 25px;
+
+    border-bottom: 8px solid #292929;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.welcome-text {
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: #ffd23f;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 65px;
+    line-height: 1.2;
+    color: #ffd23f;
+    text-shadow: 5px 5px #e63946;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    display: block;
+    color: white;
+}
+
+.hero-description {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+button {
+    background-color: #ffd23f;
+    color: #292929;
+
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+
+    padding: 12px 24px;
+
+    border: 3px solid #292929;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    box-shadow: 5px 5px #292929;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #e63946;
+    color: white;
+
+    transform: translateY(-4px);
+
+    box-shadow: 5px 8px #292929;
+}
+
+/* GENERAL SECTIONS */
+
+.content-section {
+    padding: 65px 40px;
+    border-bottom: 5px solid #292929;
+}
+
+.content-section:nth-of-type(even) {
+    background-color: #fff6df;
+}
+
+.content-section:nth-of-type(odd) {
+    background-color: #ffe4a8;
+}
+
+.content-section h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 36px;
+    color: #1557a6;
+    margin-bottom: 12px;
+}
+
+.content-section > p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* DEMONSTRATION BOX */
+
+.demo-box {
+    background-color: white;
+
+    padding: 30px;
+
+    border: 3px solid #292929;
+    border-radius: 12px;
+
+    box-shadow: 7px 7px #168aad;
+
+    margin-top: 25px;
+}
+
+.demo-box h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 24px;
+    color: #e63946;
+    margin-bottom: 12px;
+}
+
+.demo-box p {
+    margin-bottom: 15px;
+}
+
+.demo-box button {
+    margin: 8px 5px 8px 0;
+}
+
+/* OUTPUT BOX */
+
+.output-box {
+    background-color: #e8f4ff;
+    border-left: 5px solid #168aad;
+
+    padding: 15px;
+    margin-top: 18px;
+
+    min-height: 45px;
+
+    border-radius: 5px;
+    overflow-wrap: anywhere;
+}
+
+/* FOOD MENU */
+
+#menu {
+    background-color: #fff0c2;
+}
+
+.search-box {
+    margin: 25px 0;
+}
+
+#foodSearch {
+    width: 100%;
+    max-width: 450px;
+}
+
+/* FOOD CARDS CONTAINER */
+
+.food-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 25px;
+
+    margin-top: 30px;
+}
+
+/* INDIVIDUAL FOOD CARD */
+
+.food-card {
+    background-color: white;
+
+    border: 3px solid #292929;
+    border-radius: 12px;
+
+    padding: 22px;
+
+    text-align: center;
+
+    box-shadow: 6px 6px #e63946;
+
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 8px 9px #168aad;
+}
+
+.food-card h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 23px;
+    color: #1557a6;
+    margin-bottom: 12px;
+}
+
+.food-card p {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.food-card button {
+    margin-top: 10px;
+}
+
+/* SHOPPING CART */
+
+.cart-section {
+    background-color: white;
+
+    padding: 30px;
+
+    border: 3px solid #292929;
+    border-radius: 12px;
+
+    box-shadow: 7px 7px #16865b;
+
+    margin-top: 55px;
+}
+
+.cart-section h2 {
+    color: #16865b;
+    font-family: 'Fredoka', sans-serif;
+    margin-bottom: 20px;
+}
+
+#cartItems {
+    margin-bottom: 25px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    padding: 15px;
+
+    border-bottom: 2px dashed #ccc;
+}
+
+/* BILL */
+
+.bill-box {
+    background-color: #fff6df;
+
+    border: 2px dashed #e63946;
+
+    padding: 25px;
+
+    margin-top: 25px;
+}
+
+.bill-box h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 24px;
+    color: #1557a6;
+    margin-bottom: 15px;
+}
+
+.bill-box p {
+    margin: 12px 0;
+    font-weight: 500;
+}
+
+.bill-box button {
+    margin-top: 20px;
+    background-color: #16865b;
+    color: white;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #1557a6;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 35px 20px;
+
+    border-top: 7px solid #ffd23f;
+}
+
+footer h2 {
+    font-family: 'Fredoka', sans-serif;
+    color: #ffd23f;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 15px;
+    color: #eee;
+}
