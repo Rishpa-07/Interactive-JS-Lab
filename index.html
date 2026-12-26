@@ -308,6 +308,68 @@
                 placeholder="Search your favourite food...">
 
         </div>
+        <!-- FOOD MENU SECTION -->
+<section id="menu" class="content-section">
+
+    <h2>06. CAMPUS FOOD COURT 🍔</h2>
+
+    <p>Explore our delicious menu and order your favourites!</p>
+
+    <!-- FOOD CATEGORIES -->
+    <div class="food-categories">
+
+        <button class="category-btn" data-category="All">All</button>
+        <button class="category-btn" data-category="Biryani">Biryani</button>
+        <button class="category-btn" data-category="Fried Rice">Fried Rice</button>
+         <button class="category-btn" data-category="South Indian">South Indian</button>
+        <button class="category-btn" data-category="Parota">Parota</button>
+        <button class="category-btn" data-category="Juices">Juices</button>
+        <button class="category-btn" data-category="Ice Cream">Ice Cream</button>
+        <button class="category-btn" data-category="Chocolates">Chocolates</button>
+        <button class="category-btn" data-category="Cakes">Cakes</button>
+
+    </div>
+
+    <!-- SEARCH FOOD -->
+    <div class="search-box">
+        <input
+            type="text"
+            id="foodSearch"
+            placeholder="Search your favourite food..."
+        >
+    </div>
+
+    <!-- FOOD CARDS WILL APPEAR HERE -->
+    <div id="foodContainer" class="food-container"></div>
+
+    <!-- SHOPPING CART -->
+    <div class="cart-section">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cartItems">
+            <p>Your cart is empty. Add some delicious food!</p>
+        </div>
+
+        <div class="bill-box">
+
+            <h3>YOUR FINAL BILL</h3>
+
+            <p>Subtotal: ₹<span id="subtotal">0</span></p>
+
+            <p>GST (5%): ₹<span id="gst">0</span></p>
+
+            <p>Discount: ₹<span id="discount">0</span></p>
+
+            <h3>Total Amount: ₹<span id="total">0</span></h3>
+
+            <button id="placeOrderBtn">PLACE YOUR ORDER</button>
+
+        </div>
+
+    </div>
+
+</section>
 
         <!-- FOOD ITEMS -->
 
@@ -376,7 +438,7 @@
         </p>
 
         <p class="copyright">
-            © 2026 Campus Food Court | Interactive JavaScript Lab
+            © 2026 Campus Food Court 
         </p>
 
     </footer>
