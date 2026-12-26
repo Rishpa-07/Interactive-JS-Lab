@@ -161,3 +161,111 @@ document.getElementById("iifeBtn").addEventListener("click", function() {
         "IIFE: Immediately Invoked Function Expression!";
 
 });
+// ===================================
+// 3. JAVASCRIPT EVENTS
+// ===================================
+
+// MOUSE EVENTS
+
+let mouseButton = document.getElementById("mouseBtn");
+let mouseOutput = document.getElementById("mouseOutput");
+
+// Click event
+mouseButton.addEventListener("click", function() {
+    mouseOutput.innerHTML = "You clicked the button!";
+});
+
+// Double click event
+mouseButton.addEventListener("dblclick", function() {
+    mouseOutput.innerHTML = "You double-clicked the button!";
+});
+
+// Mouse over event
+mouseButton.addEventListener("mouseover", function() {
+    mouseOutput.innerHTML = "Your mouse is over the button!";
+});
+
+// Mouse out event
+mouseButton.addEventListener("mouseout", function() {
+    mouseOutput.innerHTML = "Your mouse left the button!";
+});
+
+// Mouse down event
+mouseButton.addEventListener("mousedown", function() {
+    console.log("Mouse button pressed!");
+});
+
+// Mouse up event
+mouseButton.addEventListener("mouseup", function() {
+    console.log("Mouse button released!");
+});
+
+// Mouse move event
+mouseButton.addEventListener("mousemove", function() {
+    console.log("Mouse is moving!");
+});
+// KEYBOARD EVENTS
+
+let keyboardInput = document.getElementById("keyboardInput");
+let keyboardOutput = document.getElementById("keyboardOutput");
+
+keyboardInput.addEventListener("keydown", function(event) {
+
+    keyboardOutput.innerHTML =
+        "Key pressed: " + event.key;
+
+});
+
+keyboardInput.addEventListener("keyup", function(event) {
+
+    keyboardOutput.innerHTML =
+        "Key released: " + event.key;
+
+});
+// FORM EVENTS
+
+let eventName = document.getElementById("eventName");
+let formOutput = document.getElementById("formOutput");
+let formButton = document.getElementById("formBtn");
+
+// Input event
+eventName.addEventListener("input", function() {
+
+    formOutput.innerHTML =
+        "You are typing: " + eventName.value;
+
+});
+
+// Change event
+eventName.addEventListener("change", function() {
+
+    console.log("Input value changed!");
+
+});
+
+// Focus event
+eventName.addEventListener("focus", function() {
+
+    formOutput.innerHTML = "Input field is active!";
+
+});
+
+// Blur event
+eventName.addEventListener("blur", function() {
+
+    formOutput.innerHTML = "You left the input field!";
+
+});
+
+// Click to submit the name
+formButton.addEventListener("click", function() {
+
+    let name = eventName.value;
+
+    if (name === "") {
+        formOutput.innerHTML = "Please enter your name!";
+    } else {
+        formOutput.innerHTML = "Welcome, " + name + "!";
+    }
+
+});
