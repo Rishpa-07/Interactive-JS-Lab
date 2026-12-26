@@ -1,9 +1,8 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
-    <!-- Basic Page Information -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -15,52 +14,38 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Baloo+2:wght@400;500;600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <!-- External CSS -->
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- External JavaScript -->
+    <!-- JavaScript -->
     <script src="script.js" defer></script>
-
 </head>
 
 <body>
 
-    <!-- HEADER SECTION -->
-
+    <!-- HEADER -->
     <header>
 
-        <div class="logo">
-            🍔 CAMPUS FOOD COURT
-        </div>
+        <div class="logo">🍔 CAMPUS FOOD COURT</div>
 
         <p class="header-tagline">
             Your Campus Food Destination!
         </p>
 
-        <!-- NAVIGATION BAR -->
-
         <nav>
-
             <a href="#home">HOME</a>
-
             <a href="#variables">VARIABLES</a>
-
             <a href="#functions">FUNCTIONS</a>
-
             <a href="#events">EVENTS</a>
-
             <a href="#triggers">EVENT TRIGGERS</a>
-
             <a href="#popups">POPUPS</a>
-
             <a href="#menu">FOOD MENU</a>
-
         </nav>
 
     </header>
 
-    <!-- HOME SECTION -->
 
+    <!-- HOME -->
     <section id="home" class="hero">
 
         <div class="hero-content">
@@ -75,24 +60,20 @@
             </h1>
 
             <p class="hero-description">
-
                 From your favourite snacks to delicious meals,
                 find everything you crave right here!
-
             </p>
 
             <button onclick="location.href='#menu'">
-
                 EXPLORE FOOD MENU →
-
             </button>
 
         </div>
 
     </section>
 
-    <!-- JAVASCRIPT VARIABLES AND SCOPE -->
 
+    <!-- VARIABLES AND SCOPE -->
     <section id="variables" class="content-section">
 
         <h2>01. Variables & Scope</h2>
@@ -121,8 +102,8 @@
 
     </section>
 
-    <!-- JAVASCRIPT FUNCTIONS -->
 
+    <!-- FUNCTIONS -->
     <section id="functions" class="content-section">
 
         <h2>02. JavaScript Functions</h2>
@@ -138,25 +119,11 @@
 
             <p>Explore different types of JavaScript functions.</p>
 
-            <button id="declarationBtn">
-                Function Declaration
-            </button>
-
-            <button id="expressionBtn">
-                Function Expression
-            </button>
-
-            <button id="arrowBtn">
-                Arrow Function
-            </button>
-
-            <button id="anonymousBtn">
-                Anonymous Function
-            </button>
-
-            <button id="iifeBtn">
-                IIFE Function
-            </button>
+            <button id="declarationBtn">Function Declaration</button>
+            <button id="expressionBtn">Function Expression</button>
+            <button id="arrowBtn">Arrow Function</button>
+            <button id="anonymousBtn">Anonymous Function</button>
+            <button id="iifeBtn">IIFE Function</button>
 
             <div id="functionOutput" class="output-box"></div>
 
@@ -164,8 +131,8 @@
 
     </section>
 
-    <!-- JAVASCRIPT EVENTS -->
 
+    <!-- EVENTS -->
     <section id="events" class="content-section">
 
         <h2>03. JavaScript Events</h2>
@@ -179,9 +146,7 @@
 
             <h3>Mouse Events</h3>
 
-            <button id="mouseBtn">
-                Interact With Me
-            </button>
+            <button id="mouseBtn">Interact With Me</button>
 
             <p id="mouseOutput" class="output-box">
                 Try clicking or moving your mouse over the button.
@@ -201,9 +166,7 @@
             <input type="text" id="eventName"
                 placeholder="Enter your name">
 
-            <button id="formBtn">
-                Submit Name
-            </button>
+            <button id="formBtn">Submit Name</button>
 
             <p id="formOutput" class="output-box"></p>
 
@@ -211,8 +174,8 @@
 
     </section>
 
-    <!-- EVENT TRIGGERS -->
 
+    <!-- EVENT TRIGGERS -->
     <section id="triggers" class="content-section">
 
         <h2>04. JavaScript Event Triggers</h2>
@@ -226,25 +189,11 @@
 
             <h3>Event Trigger Playground</h3>
 
-            <button id="triggerBtn">
-                Trigger Event
-            </button>
-
-            <button id="autoAddBtn">
-                Auto Add to Cart
-            </button>
-
-            <button id="cartBtn">
-                Add Sample Item
-            </button>
-
-            <button id="removeEventBtn">
-                Remove Event Listener
-            </button>
-
-            <button id="customEventBtn">
-                Generate Custom Event
-            </button>
+            <button id="triggerBtn">Trigger Event</button>
+            <button id="autoAddBtn">Auto Add to Cart</button>
+            <button id="cartBtn">Add Sample Item</button>
+            <button id="removeEventBtn">Remove Event Listener</button>
+            <button id="customEventBtn">Generate Custom Event</button>
 
             <p id="triggerOutput" class="output-box">
                 Event results will appear here.
@@ -254,8 +203,8 @@
 
     </section>
 
-    <!-- POPUP BOXES -->
 
+    <!-- POPUP BOXES -->
     <section id="popups" class="content-section">
 
         <h2>05. JavaScript Popup Boxes</h2>
@@ -269,17 +218,9 @@
 
             <h3>Popup Playground</h3>
 
-            <button id="alertBtn">
-                Alert Box
-            </button>
-
-            <button id="confirmBtn">
-                Confirm Order
-            </button>
-
-            <button id="promptBtn">
-                Enter Customer Name
-            </button>
+            <button id="alertBtn">Alert Box</button>
+            <button id="confirmBtn">Confirm Order</button>
+            <button id="promptBtn">Enter Customer Name</button>
 
             <p id="popupOutput" class="output-box">
                 Your popup results will appear here.
@@ -288,85 +229,79 @@
         </div>
 
     </section>
-        <!-- FOOD MENU SECTION -->
-<section id="menu" class="content-section">
-
-    <h2>06. CAMPUS FOOD COURT 🍔</h2>
-
-    <p>Explore our delicious menu and order your favourites!</p>
-
-    <!-- FOOD CATEGORIES -->
-    <div class="food-categories">
-
-        <button class="category-btn" data-category="All">All</button>
-        <button class="category-btn" data-category="Biryani">Biryani</button>
-        <button class="category-btn" data-category="Fried Rice">Fried Rice</button>
-         <button class="category-btn" data-category="South Indian">South Indian</button>
-        <button class="category-btn" data-category="Parota">Parota</button>
-        <button class="category-btn" data-category="Juices">Juices</button>
-        <button class="category-btn" data-category="Ice Cream">Ice Cream</button>
-        <button class="category-btn" data-category="Chocolates">Chocolates</button>
-        <button class="category-btn" data-category="Cakes">Cakes</button>
-
-    </div>
-
-    <!-- SEARCH FOOD -->
-    <div class="search-box">
-        <input
-            type="text"
-            id="foodSearch"
-            placeholder="Search your favourite food..."
-        >
-    </div>
-
-    <!-- FOOD CARDS WILL APPEAR HERE -->
-    <div id="foodContainer" class="food-container"></div>
 
 
-        <!-- FOOD ITEMS -->
+    <!-- FOOD MENU -->
+    <section id="menu" class="content-section">
 
-        <div id="foodContainer" class="food-container">
+        <h2>06. CAMPUS FOOD COURT 🍔</h2>
 
-            <!-- Food cards will be added here using JavaScript -->
+        <p>
+            Explore our delicious menu and order your favourites!
+        </p>
+
+        <!-- FOOD CATEGORIES -->
+        <div class="food-categories">
+
+            <button class="category-btn active" data-category="All">All</button>
+            <button class="category-btn" data-category="Biryani">Biryani</button>
+            <button class="category-btn" data-category="Fried Rice">Fried Rice</button>
+            <button class="category-btn" data-category="South Indian">South Indian</button>
+            <button class="category-btn" data-category="Parota">Parota</button>
+            <button class="category-btn" data-category="Juices">Juices</button>
+            <button class="category-btn" data-category="Ice Cream">Ice Cream</button>
+            <button class="category-btn" data-category="Chocolates">Chocolates</button>
+            <button class="category-btn" data-category="Cakes">Cakes</button>
 
         </div>
 
-        <!-- SHOPPING CART -->
+        <!-- SEARCH -->
+        <div class="search-box">
 
-        <div class="cart-section">
+            <input
+                type="text"
+                id="foodSearch"
+                placeholder="Search your favourite food..."
+            >
+
+        </div>
+
+        <!-- FOOD CARDS: ONLY ONE CONTAINER -->
+        <div id="foodContainer" class="food-container"></div>
+
+
+        <!-- SHOPPING CART -->
+        <div class="cart-section" id="shoppingCart">
 
             <h2>🛒 Your Shopping Cart</h2>
 
             <div id="cartItems">
-
                 <p>Your cart is empty. Add some delicious food!</p>
-
             </div>
 
-            <!-- BILL DETAILS -->
-
+            <!-- BILL -->
             <div class="bill-box">
 
                 <h3>YOUR FINAL BILL</h3>
 
                 <p>
                     Subtotal:
-                    ₹<span id="subtotal">0</span>
+                    ₹<span id="subtotal">0.00</span>
                 </p>
 
                 <p>
                     GST (5%):
-                    ₹<span id="gst">0</span>
+                    ₹<span id="gst">0.00</span>
                 </p>
 
                 <p>
                     Discount:
-                    ₹<span id="discount">0</span>
+                    ₹<span id="discount">0.00</span>
                 </p>
 
                 <h3>
                     Total Amount:
-                    ₹<span id="total">0</span>
+                    ₹<span id="total">0.00</span>
                 </h3>
 
                 <button id="placeOrderBtn">
@@ -379,8 +314,8 @@
 
     </section>
 
-    <!-- FOOTER -->
 
+    <!-- FOOTER -->
     <footer>
 
         <h2>🍔 CAMPUS FOOD COURT</h2>
@@ -390,11 +325,11 @@
         </p>
 
         <p class="copyright">
-            © 2026 Campus Food Court 
+            © 2026 Campus Food Court
         </p>
 
     </footer>
 
 </body>
-
 </html>
+
