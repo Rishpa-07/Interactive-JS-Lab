@@ -269,3 +269,154 @@ formButton.addEventListener("click", function() {
     }
 
 });
+// ===================================
+// 4. CAMPUS FOOD COURT FOOD MENU
+// ===================================
+
+const foodItems = [
+
+    // BIRYANI
+    { id: 1, name: "Chicken Biryani", category: "Biryani", price: 150, emoji: "🍗" },
+    { id: 2, name: "Mutton Biryani", category: "Biryani", price: 200, emoji: "🍖" },
+    { id: 3, name: "Veg Biryani", category: "Biryani", price: 100, emoji: "🍚" },
+    { id: 4, name: "Egg Biryani", category: "Biryani", price: 120, emoji: "🥚" },
+
+    // FRIED RICE
+    { id: 5, name: "Chicken Fried Rice", category: "Fried Rice", price: 130, emoji: "🍛" },
+    { id: 6, name: "Egg Fried Rice", category: "Fried Rice", price: 100, emoji: "🍳" },
+    { id: 7, name: "Veg Fried Rice", category: "Fried Rice", price: 80, emoji: "🥗" },
+
+    // SOUTH INDIAN
+    { id: 8, name: "Masala Dosa", category: "South Indian", price: 60, emoji: "🥞" },
+    { id: 9, name: "Plain Dosa", category: "South Indian", price: 40, emoji: "🥞" },
+    { id: 10, name: "Idly", category: "South Indian", price: 30, emoji: "🍘" },
+    { id: 11, name: "Vada", category: "South Indian", price: 30, emoji: "🍩" },
+    { id: 12, name: "Puri", category: "South Indian", price: 40, emoji: "🫓" },
+
+    // PAROTA
+    { id: 13, name: "Plain Parota", category: "Parota", price: 40, emoji: "🫓" },
+    { id: 14, name: "Egg Parota", category: "Parota", price: 60, emoji: "🍳" },
+
+    // JUICES
+    { id: 15, name: "Orange Juice", category: "Juices", price: 40, emoji: "🍊" },
+    { id: 16, name: "Mango Juice", category: "Juices", price: 50, emoji: "🥭" },
+    { id: 17, name: "Watermelon Juice", category: "Juices", price: 40, emoji: "🍉" },
+
+    // DESSERTS
+    { id: 18, name: "Chocolate Ice Cream", category: "Ice Cream", price: 50, emoji: "🍨" },
+    { id: 19, name: "Vanilla Ice Cream", category: "Ice Cream", price: 40, emoji: "🍦" },
+    { id: 20, name: "Chocolate", category: "Chocolates", price: 30, emoji: "🍫" },
+    { id: 21, name: "Chocolate Cake", category: "Cakes", price: 60, emoji: "🍰" },
+    { id: 22, name: "Black Forest Cake", category: "Cakes", price: 70, emoji: "🍰" }
+
+];
+
+// Select the food container
+const foodContainer = document.getElementById("foodContainer");
+
+// Display food items
+function displayFoodItems(items) {
+
+    foodContainer.innerHTML = "";
+
+    items.forEach(function(item) {
+
+        foodContainer.innerHTML += `
+            <div class="food-card">
+                <div class="food-emoji">${item.emoji}</div>
+                <h3>${item.name}</h3>
+                <p>${item.category}</p>
+                <h4>₹${item.price}</h4>
+                <button class="add-to-cart" data-id="${item.id}">
+                    ADD TO CART
+                </button>
+            </div>
+        `;
+
+    });
+
+}
+
+// Display all food items when the page loads
+displayFoodItems(foodItems);
+// ===================================
+// 5. EVENT HANDLING AND TRIGGERS
+// ===================================
+
+let triggerOutput = document.getElementById("triggerOutput");
+
+// 1. DOM EVENT PROPERTY
+document.getElementById("triggerBtn").onclick = function() {
+
+    triggerOutput.innerHTML = "DOM event property executed!";
+
+};
+
+
+// 2. ADD EVENT LISTENER
+let sampleButton = document.getElementById("cartBtn");
+
+function sampleCartMessage() {
+
+    triggerOutput.innerHTML = "Sample food item added successfully!";
+
+}
+
+sampleButton.addEventListener("click", sampleCartMessage);
+
+
+// 3. CLICK() METHOD
+document.getElementById("autoAddBtn").addEventListener("click", function() {
+
+    sampleButton.click();
+
+});
+
+
+// 4. DISPATCHEVENT()
+document.getElementById("cartBtn").addEventListener("dblclick", function() {
+
+    triggerOutput.innerHTML = "Double-click event triggered!";
+
+});
+
+document.getElementById("triggerBtn").addEventListener("dblclick", function() {
+
+    sampleButton.dispatchEvent(new Event("click"));
+
+});
+
+
+// 5. REMOVE EVENT LISTENER
+document.getElementById("removeEventBtn").addEventListener("click", function() {
+
+    sampleButton.removeEventListener("click", sampleCartMessage);
+
+    triggerOutput.innerHTML = "Sample button event listener removed!";
+
+});
+
+
+// 6. CUSTOM EVENT
+document.addEventListener("foodOrder", function(event) {
+
+    triggerOutput.innerHTML =
+        "Custom Event: " + event.detail.food +
+        " | Price: ₹" + event.detail.price;
+
+});
+
+document.getElementById("customEventBtn").addEventListener("click", function() {
+
+    let myEvent = new CustomEvent("foodOrder", {
+
+        detail: {
+            food: "Chicken Biryani",
+            price: 150
+        }
+
+    });
+
+    document.dispatchEvent(myEvent);
+
+});
