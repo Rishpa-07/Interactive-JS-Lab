@@ -369,28 +369,35 @@ function renderMenu() {
     document.getElementById("menuResultCount").textContent =
         `${filteredItems.length} ITEMS AVAILABLE`;
 }
+function showToast(message) {
+    let toast = document.getElementById("toastMessage");
 
+    if (!toast) {
+        toast = document.createElement("div");
+        toast.id = "toastMessage";
+        toast.className = "toast-message";
+        document.body.appendChild(toast);
+    }
+
+    toast.textContent = message;
+    toast.classList.add("show");
+
+    clearTimeout(window.toastTimer);
+
+    window.toastTimer = setTimeout(() => {
+        toast.classList.remove("show");
+    }, 2000);
+}
 
 /* =========================================
-   6. ADD FOOD TO CART
-========================================= */
-
-function addToCart(id) {
-
+  function addToCart(id) {
     const item = foodItems.find(food => food.id === id);
 
     if (!item) return;
 
     if (cart.has(id)) {
-
-        const currentItem = cart.get(id);
-
-        currentItem.quantity++;
-
-        cart.set(id, currentItem);
-
+        cart.get(id).quantity++;
     } else {
-
         cart.set(id, {
             ...item,
             quantity: 1
@@ -399,9 +406,8 @@ function addToCart(id) {
 
     renderCart();
 
-    showToast(item.name + " added to your cart!");
+    showToast(`${item.name} added to cart!`);
 }
-
 
 /* =========================================
    7. CHANGE QUANTITY
@@ -488,10 +494,11 @@ function renderCart() {
 
     const items = [...cart.values()];
 
-    const totalQuantity = items.reduce(
-        (sum, item) => sum + item.quantity,
-        0
-    );
+    
+    const totalQuantity = [...cart.values()]
+    .reduce((sum, item) => sum + item.quantity, 0);
+
+cartCount.textContent = totalQuantity;
 
     document.getElementById("cartCount").textContent =
         totalQuantity;
