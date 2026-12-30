@@ -1,7 +1,7 @@
 
 /* =========================================
    CAMPUS CRAVINGS
-   Contemporary playful food brand
+   Playful Premium Food Ordering Website
 ========================================= */
 
 :root {
@@ -107,10 +107,6 @@ button {
     font-weight: 700;
 }
 
-.nav-links a {
-    transition: color 0.2s ease;
-}
-
 .nav-links a:hover {
     color: var(--red);
 }
@@ -142,6 +138,40 @@ button {
     grid-template-columns: 1.05fr 0.95fr;
     align-items: center;
     gap: 65px;
+
+    /* Required for particles background */
+    position: relative;
+    overflow: hidden;
+}
+
+/* PARTICLES.JS BACKGROUND */
+
+#particles-js {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: auto;
+}
+
+#particles-js canvas {
+    display: block;
+    vertical-align: bottom;
+}
+
+/* Keep hero content above particles */
+
+.hero > .hero-content,
+.hero > .hero-image-wrap {
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.hero a,
+.hero button {
+    pointer-events: auto;
 }
 
 .eyebrow {
@@ -164,6 +194,21 @@ button {
 .hero h1 span {
     display: block;
     color: var(--red);
+}
+
+.typed-line {
+    font-family: var(--heading);
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--plum);
+    margin-top: 20px;
+    min-height: 35px;
+}
+
+.typed-cursor {
+    color: var(--red);
+    font-weight: 800;
+    font-size: 25px;
 }
 
 .hero-description {
@@ -381,10 +426,10 @@ button {
     overflow: hidden;
     transition: 0.3s;
     border: 1px solid rgba(73, 40, 62, 0.06);
+    transform-style: preserve-3d;
 }
 
 .food-card:hover {
-    transform: translateY(-7px);
     box-shadow: 0 15px 35px rgba(73, 40, 62, 0.12);
 }
 
@@ -784,7 +829,7 @@ footer > span {
 }
 
 
-/* DIALOGS */
+/* CHECKOUT DIALOG */
 
 .checkout-dialog,
 .success-dialog {
@@ -886,7 +931,7 @@ footer > span {
 }
 
 
-/* SUCCESS */
+/* SUCCESS DIALOG */
 
 .success-content {
     padding: 45px 35px 35px;
@@ -977,7 +1022,7 @@ footer > span {
 }
 
 
-/* RESPONSIVE */
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 1050px) {
 
@@ -1111,6 +1156,10 @@ footer > span {
         font-size: 46px;
     }
 
+    .typed-line {
+        font-size: 18px;
+    }
+
     .hero-image-wrap {
         height: 260px;
     }
@@ -1156,28 +1205,4 @@ footer > span {
         height: 55px;
     }
 
-}
-/* =================================
-   TYPED.JS ANIMATION
-================================= */
-
-.typed-line {
-    font-family: "Bricolage Grotesque", sans-serif;
-    font-size: 23px;
-    font-weight: 700;
-    color: var(--plum);
-    margin-top: 20px;
-    min-height: 35px;
-}
-
-.typed-cursor {
-    color: var(--red);
-    font-weight: 800;
-    font-size: 25px;
-}
-
-@media (max-width: 600px) {
-    .typed-line {
-        font-size: 18px;
-    }
 }

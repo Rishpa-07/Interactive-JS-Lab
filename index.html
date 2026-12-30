@@ -6,22 +6,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Campus Cravings | Good Mood Food</title>
 
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+    <!-- AOS CSS (for our next library) -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
-    <!-- AOS CSS -->
-<link
-  href="https://unpkg.com/aos@2.3.4/dist/aos.css"
-  rel="stylesheet"
->
 </head>
 
 <body>
 
     <!-- HEADER -->
     <header class="site-header">
+
         <a href="#" class="brand">
             <span class="brand-mark">CC.</span>
             <span>campus<span class="brand-light">cravings</span></span>
@@ -35,14 +35,20 @@
         <a href="#order" class="header-order">
             My order <span id="cartCount">0</span>
         </a>
+
     </header>
 
 
-    <!-- HERO SECTION -->
     <main>
+
+        <!-- HERO SECTION -->
         <section class="hero">
 
+            <!-- PARTICLES.JS BACKGROUND -->
+            <div id="particles-js"></div>
+
             <div class="hero-content">
+
                 <p class="eyebrow">✳ THE CAMPUS HUNGER DEPARTMENT</p>
 
                 <h1>
@@ -50,24 +56,38 @@
                     <span>Lunch can't.</span>
                 </h1>
 
+                <!-- TYPED.JS ANIMATION -->
+                <p class="typed-line">
+                    <span id="typedText"></span>
+                </p>
+
                 <p class="hero-description">
                     Brain fried? Deadlines chasing? We've got the good stuff.
                     Find your next favourite bite without leaving campus.
                 </p>
 
                 <div class="hero-actions">
+
                     <a href="#menu" class="primary-button">
                         Feed your mood <span>↗</span>
                     </a>
 
-                    <span class="hero-note">No cooking. No waiting forever.</span>
+                    <span class="hero-note">
+                        No cooking. No waiting forever.
+                    </span>
+
                 </div>
+
             </div>
 
+
             <div class="hero-image-wrap">
-                <img src="images/chicken-biryani.jpg"
-                     alt="Delicious chicken biryani"
-                     class="hero-image">
+
+                <img
+                    src="images/chicken-biryani.jpg"
+                    alt="Delicious chicken biryani"
+                    class="hero-image"
+                >
 
                 <div class="image-label">
                     <span>THE DAILY CRAVING</span>
@@ -77,6 +97,7 @@
                 <div class="hero-sticker">
                     GOOD MOOD<br>FOOD ✳
                 </div>
+
             </div>
 
         </section>
@@ -86,6 +107,7 @@
         <section class="menu-section" id="menu">
 
             <div class="section-heading">
+
                 <div>
                     <p class="eyebrow">✳ THE GOOD STUFF</p>
                     <h2>What's calling<br>your name?</h2>
@@ -94,6 +116,7 @@
                 <p class="section-side-text">
                     A little warning: scrolling hungry may lead to ordering everything.
                 </p>
+
             </div>
 
 
@@ -101,10 +124,15 @@
             <div class="menu-tools">
 
                 <div class="search-box">
+
                     <span>⌕</span>
-                    <input type="text"
-                           id="foodSearch"
-                           placeholder="Looking for something delicious?">
+
+                    <input
+                        type="text"
+                        id="foodSearch"
+                        placeholder="Looking for something delicious?"
+                    >
+
                 </div>
 
                 <p id="menuResultCount">16 delicious things</p>
@@ -158,10 +186,11 @@
         </section>
 
 
-        <!-- ORDER AND BILLING SECTION -->
+        <!-- ORDER SECTION -->
         <section class="order-section" id="order">
 
             <div class="order-heading">
+
                 <div>
                     <p class="eyebrow">✳ YOUR CRAVINGS, COLLECTED</p>
                     <h2>The damage<br>so far.</h2>
@@ -170,6 +199,7 @@
                 <p class="order-subtitle">
                     Good choices. Great taste. Let's get you fed.
                 </p>
+
             </div>
 
 
@@ -201,6 +231,7 @@
                 <div class="billing-panel">
 
                     <p class="eyebrow">THE FINAL COUNTDOWN</p>
+
                     <h3>Let's do the math.</h3>
 
                     <div class="bill-details">
@@ -250,6 +281,7 @@
 
     <!-- FOOTER -->
     <footer>
+
         <a href="#" class="brand footer-brand">
             <span class="brand-mark">CC.</span>
             <span>campus<span class="brand-light">cravings</span></span>
@@ -258,6 +290,7 @@
         <p>Good taste. Questionable lecture attendance.</p>
 
         <span>© <span id="year"></span> Campus Cravings</span>
+
     </footer>
 
 
@@ -269,7 +302,9 @@
         <div class="dialog-content">
 
             <p class="eyebrow">✳ ALMOST THERE</p>
+
             <h2>Let's get you fed.</h2>
+
             <p class="dialog-description">
                 Just a few details before your food adventure begins.
             </p>
@@ -277,18 +312,25 @@
             <form id="checkoutForm">
 
                 <label for="customerName">Your name</label>
-                <input type="text"
-                       id="customerName"
-                       placeholder="What should we call you?"
-                       required>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="What should we call you?"
+                    required
+                >
 
                 <label for="studentId">Student ID</label>
-                <input type="text"
-                       id="studentId"
-                       placeholder="Enter your student ID"
-                       required>
+
+                <input
+                    type="text"
+                    id="studentId"
+                    placeholder="Enter your student ID"
+                    required
+                >
 
                 <label for="pickupLocation">Pickup location</label>
+
                 <select id="pickupLocation" required>
                     <option value="">Choose your pickup spot</option>
                     <option value="Main Canteen">Main Canteen</option>
@@ -297,9 +339,12 @@
                 </select>
 
                 <label for="orderNote">Anything else? (Optional)</label>
-                <textarea id="orderNote"
-                          placeholder="Extra spicy? Less sugar? Tell us..."
-                          rows="3"></textarea>
+
+                <textarea
+                    id="orderNote"
+                    placeholder="Extra spicy? Less sugar? Tell us..."
+                    rows="3"
+                ></textarea>
 
                 <div class="dialog-total">
                     <span>Your total</span>
@@ -352,30 +397,30 @@
     </dialog>
 
 
-    <!-- TOAST MESSAGE -->
+    <!-- TOAST -->
     <div class="toast" id="toast"></div>
 
 
-    <!-- Typed.js -->
-<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <!-- LIBRARY 1: TYPED.JS -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
 
-<!-- Particles.js -->
-<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <!-- LIBRARY 2: PARTICLES.JS -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
 
-<!-- Vanilla Tilt.js -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <!-- LIBRARY 3: VANILLA TILT -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
 
-<!-- AOS -->
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <!-- LIBRARY 4: AOS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 
-<!-- CountUp.js -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/1.9.3/countUp.min.js"></script>
+    <!-- LIBRARY 5: COUNTUP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/1.9.3/countUp.min.js"></script>
 
-<!-- GSAP -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <!-- LIBRARY 6: GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 
-<!-- Your JavaScript -->
-<script src="script.js"></script>
+    <!-- MAIN JAVASCRIPT -->
+    <script src="script.js"></script>
 
 </body>
 </html>

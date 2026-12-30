@@ -1,7 +1,7 @@
 
 /* =========================================
    CAMPUS CRAVINGS
-   Complete Food Ordering System
+   FOOD ORDERING SYSTEM
 ========================================= */
 
 
@@ -327,6 +327,8 @@ function displayFoodItems() {
 
     emptyMenu.hidden = filteredItems.length !== 0;
 
+
+    // Reapply Vanilla Tilt when we add that library.
 }
 
 
@@ -347,7 +349,6 @@ categoryList.addEventListener("click", function(event) {
 
 
     button.classList.add("active");
-
 
     selectedCategory = button.dataset.category;
 
@@ -475,7 +476,6 @@ function displayCart() {
                         type="button"
                         data-action="decrease"
                         data-id="${item.id}"
-                        aria-label="Decrease quantity"
                     >−</button>
 
                     <span>${item.quantity}</span>
@@ -484,7 +484,6 @@ function displayCart() {
                         type="button"
                         data-action="increase"
                         data-id="${item.id}"
-                        aria-label="Increase quantity"
                     >+</button>
 
                 </div>
@@ -595,11 +594,9 @@ function calculateBill() {
 
     const gst = subtotal * 0.05;
 
-
     const discount = subtotal >= 500
         ? subtotal * 0.10
         : 0;
-
 
     const total = subtotal + gst - discount;
 
@@ -736,13 +733,17 @@ checkoutForm.addEventListener("submit", function(event) {
     }
 
 
-    const customer = document.getElementById("customerName").value.trim();
+    const customer =
+        document.getElementById("customerName").value.trim();
 
-    const student = document.getElementById("studentId").value.trim();
+    const student =
+        document.getElementById("studentId").value.trim();
 
-    const pickup = document.getElementById("pickupLocation").value;
+    const pickup =
+        document.getElementById("pickupLocation").value;
 
-    const note = document.getElementById("orderNote").value.trim();
+    const note =
+        document.getElementById("orderNote").value.trim();
 
 
     if (!customer || !student || !pickup) {
@@ -796,13 +797,14 @@ checkoutForm.addEventListener("submit", function(event) {
     };
 
 
-    /* Save order receipt in localStorage */
+    /* SAVE ORDER IN LOCAL STORAGE */
 
     let savedOrders = [];
 
     try {
 
-        const storedOrders = localStorage.getItem("campusFoodOrders");
+        const storedOrders =
+            localStorage.getItem("campusFoodOrders");
 
         savedOrders = storedOrders ? JSON.parse(storedOrders) : [];
 
@@ -840,7 +842,7 @@ checkoutForm.addEventListener("submit", function(event) {
     }
 
 
-    /* Show success popup */
+    /* SHOW SUCCESS POPUP */
 
     orderNumber.textContent = newOrder.orderId;
 
@@ -848,7 +850,9 @@ checkoutForm.addEventListener("submit", function(event) {
 
 
     successMessage.textContent =
-        "Thanks, " + customer + "! Your order will be ready for pickup at " + pickup + ".";
+        "Thanks, " + customer +
+        "! Your order will be ready for pickup at " +
+        pickup + ".";
 
 
     checkoutDialog.close();
@@ -856,12 +860,11 @@ checkoutForm.addEventListener("submit", function(event) {
     successDialog.showModal();
 
 
-    /* Clear cart after successful order */
+    /* CLEAR CART */
 
     cart = [];
 
     updateCart();
-
 
     checkoutForm.reset();
 
@@ -926,43 +929,222 @@ document.getElementById("year").textContent =
     new Date().getFullYear();
 
 
-/* 20. INITIALIZE WEBSITE */
+/* =========================================
+   LIBRARY 1: TYPED.JS
+========================================= */
+
+if (typeof Typed !== "undefined") {
+
+    const typedAnimation = new Typed("#typedText", {
+
+        strings: [
+
+            "Let's eat something amazing!",
+
+            "Your favourite food is waiting.",
+
+            "Good food. Better mood.",
+
+            "One more bite? Absolutely!",
+
+            "Study hard. Eat harder!"
+
+        ],
+
+        typeSpeed: 55,
+
+        backSpeed: 30,
+
+        backDelay: 1500,
+
+        startDelay: 500,
+
+        loop: true,
+
+        showCursor: true,
+
+        cursorChar: "|"
+
+    });
+
+} else {
+
+    console.warn("Typed.js library could not be loaded.");
+
+}
+
+
+/* =========================================
+   LIBRARY 2: PARTICLES.JS
+========================================= */
+
+if (typeof particlesJS !== "undefined") {
+
+    particlesJS("particles-js", {
+
+        particles: {
+
+            number: {
+
+                value: 45,
+
+                density: {
+
+                    enable: true,
+
+                    value_area: 800
+
+                }
+
+            },
+
+            color: {
+
+                value: [
+
+                    "#E94F37",
+
+                    "#F5D66B",
+
+                    "#49283E"
+
+                ]
+
+            },
+
+            shape: {
+
+                type: "circle"
+
+            },
+
+            opacity: {
+
+                value: 0.45,
+
+                random: true,
+
+                anim: {
+
+                    enable: true,
+
+                    speed: 0.8,
+
+                    opacity_min: 0.15,
+
+                    sync: false
+
+                }
+
+            },
+
+            size: {
+
+                value: 5,
+
+                random: true
+
+            },
+
+            line_linked: {
+
+                enable: true,
+
+                distance: 140,
+
+                color: "#E94F37",
+
+                opacity: 0.18,
+
+                width: 1
+
+            },
+
+            move: {
+
+                enable: true,
+
+                speed: 1.5,
+
+                direction: "none",
+
+                random: false,
+
+                straight: false,
+
+                out_mode: "out",
+
+                bounce: false
+
+            }
+
+        },
+
+        interactivity: {
+
+            detect_on: "canvas",
+
+            events: {
+
+                onhover: {
+
+                    enable: true,
+
+                    mode: "grab"
+
+                },
+
+                onclick: {
+
+                    enable: true,
+
+                    mode: "push"
+
+                },
+
+                resize: true
+
+            },
+
+            modes: {
+
+                grab: {
+
+                    distance: 160,
+
+                    line_linked: {
+
+                        opacity: 0.5
+
+                    }
+
+                },
+
+                push: {
+
+                    particles_nb: 4
+
+                }
+
+            }
+
+        },
+
+        retina_detect: true
+
+    });
+
+} else {
+
+    console.warn("Particles.js library could not be loaded.");
+
+}
+
+
+/* =========================================
+   INITIALIZE WEBSITE
+========================================= */
 
 displayFoodItems();
 
 updateCart();
-/* =================================
-   LIBRARY 1: TYPED.JS
-================================= */
-
-const typedAnimation = new Typed("#typedText", {
-
-    strings: [
-
-        "Let's eat something amazing!",
-
-        "Your favourite food is waiting.",
-
-        "Good food. Better mood.",
-
-        "One more bite? Absolutely!",
-
-        "Study hard. Eat harder!"
-
-    ],
-
-    typeSpeed: 55,
-
-    backSpeed: 30,
-
-    backDelay: 1500,
-
-    startDelay: 500,
-
-    loop: true,
-
-    showCursor: true,
-
-    cursorChar: "|"
-
-});
