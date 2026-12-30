@@ -931,3 +931,38 @@ document.getElementById("year").textContent =
 displayFoodItems();
 
 updateCart();
+/* =================================
+   LIBRARY 1: TYPED.JS
+================================= */
+
+const typedAnimation = new Typed("#typedText", {
+
+    strings: [
+
+        "Let's eat something amazing!",
+
+        "Your favourite food is waiting.",
+
+        "Good food. Better mood.",
+
+        "One more bite? Absolutely!",
+
+        "Study hard. Eat harder!"
+
+    ],
+
+    typeSpeed: 55,
+
+    backSpeed: 30,
+
+    backDelay: 1500,
+
+    startDelay: 500,
+
+    loop: true,
+
+    showCursor: true,
+
+    cursorChar: "|"
+
+});
