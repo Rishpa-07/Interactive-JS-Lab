@@ -1,851 +1,933 @@
-// ============================================
-// CAMPUS CRAVINGS - FOOD COURT WEBSITE
-// ============================================
+
+/* =========================================
+   CAMPUS CRAVINGS
+   Complete Food Ordering System
+========================================= */
 
 
-// 1. FOOD MENU
-// Only items with corresponding images are included.
+/* 1. FOOD DATA */
 
 const foodItems = [
-  {
-    id: 1,
-    name: "Chicken Biryani",
-    category: "Biryani",
-    price: 120,
-    image: "images/chicken-biryani.jpg",
-    description: "Aromatic rice with spicy chicken.",
-    tag: "Bestseller"
-  },
-  {
-    id: 2,
-    name: "Mutton Biryani",
-    category: "Biryani",
-    price: 160,
-    image: "images/mutton-biryani.jpg",
-    description: "Rich and flavourful mutton biryani.",
-    tag: "Popular"
-  },
-  {
-    id: 3,
-    name: "Veg Biryani",
-    category: "Biryani",
-    price: 90,
-    image: "images/veg-biryani.jpg",
-    description: "Delicious vegetable dum biryani.",
-    tag: "Veg"
-  },
-  {
-    id: 4,
-    name: "Egg Biryani",
-    category: "Biryani",
-    price: 100,
-    image: "images/egg-biryani.jpg",
-    description: "Spiced rice served with boiled eggs.",
-    tag: "Favourite"
-  },
-  {
-    id: 5,
-    name: "Chicken Fried Rice",
-    category: "Rice",
-    price: 110,
-    image: "images/chicken-fried-rice.jpg",
-    description: "Wok-tossed rice with chicken.",
-    tag: "Popular"
-  },
-  {
-    id: 6,
-    name: "Egg Fried Rice",
-    category: "Rice",
-    price: 90,
-    image: "images/egg-fried-rice.jpg",
-    description: "Classic fried rice with egg.",
-    tag: "Favourite"
-  },
-  {
-    id: 7,
-    name: "Masala Dosa",
-    category: "Breakfast",
-    price: 50,
-    image: "images/masala-dosa.jpg",
-    description: "Crispy dosa with potato masala.",
-    tag: "South Indian"
-  },
-  {
-    id: 8,
-    name: "Idly",
-    category: "Breakfast",
-    price: 30,
-    image: "images/idly.jpg",
-    description: "Soft idlis served with chutney.",
-    tag: "Light Bite"
-  },
-  {
-    id: 9,
-    name: "Egg Puff",
-    category: "Snacks",
-    price: 25,
-    image: "images/egg-puff.jpg",
-    description: "Flaky pastry with spicy egg filling.",
-    tag: "Snack"
-  },
-  {
-    id: 10,
-    name: "Pani Puri",
-    category: "Snacks",
-    price: 30,
-    image: "images/pani-puri.jpg",
-    description: "Crispy puris with tangy flavoured water.",
-    tag: "Street Food"
-  },
-  {
-    id: 11,
-    name: "Mango Juice",
-    category: "Drinks",
-    price: 40,
-    image: "images/mango-juice.jpg",
-    description: "Refreshing seasonal mango juice.",
-    tag: "Fresh"
-  },
-  {
-    id: 12,
-    name: "Orange Juice",
-    category: "Drinks",
-    price: 40,
-    image: "images/orange-juice.jpg",
-    description: "Fresh and citrusy orange juice.",
-    tag: "Fresh"
-  },
-  {
-    id: 13,
-    name: "Cold Coffee",
-    category: "Drinks",
-    price: 60,
-    image: "images/cold-coffee.jpg",
-    description: "Chilled coffee with a creamy finish.",
-    tag: "Chilled"
-  },
-  {
-    id: 14,
-    name: "Chocolate Cake",
-    category: "Desserts",
-    price: 70,
-    image: "images/chocolate-cake.jpg",
-    description: "Rich and soft chocolate cake.",
-    tag: "Sweet"
-  },
-  {
-    id: 15,
-    name: "Black Forest Cake",
-    category: "Desserts",
-    price: 80,
-    image: "images/black-forest-cake.jpg",
-    description: "Chocolate cake with cream and cherries.",
-    tag: "Favourite"
-  },
-  {
-    id: 16,
-    name: "Red Velvet Cake",
-    category: "Desserts",
-    price: 90,
-    image: "images/red-velvet-cake.jpg",
-    description: "Soft red velvet with cream frosting.",
-    tag: "Special"
-  }
+
+    {
+        id: 1,
+        name: "Chicken Biryani",
+        category: "Biryani",
+        price: 140,
+        image: "images/chicken-biryani.jpg",
+        description: "Aromatic rice, tender chicken and bold spices.",
+        tag: "Bestseller"
+    },
+
+    {
+        id: 2,
+        name: "Mutton Biryani",
+        category: "Biryani",
+        price: 180,
+        image: "images/mutton-biryani.jpg",
+        description: "Rich, flavour-packed biryani worth the wait.",
+        tag: "Must try"
+    },
+
+    {
+        id: 3,
+        name: "Veg Biryani",
+        category: "Biryani",
+        price: 110,
+        image: "images/veg-biryani.jpg",
+        description: "A colourful mix of rice, vegetables and spices.",
+        tag: "Veg pick"
+    },
+
+    {
+        id: 4,
+        name: "Egg Biryani",
+        category: "Biryani",
+        price: 120,
+        image: "images/egg-biryani.jpg",
+        description: "Spiced rice paired with perfectly cooked eggs.",
+        tag: "Popular"
+    },
+
+    {
+        id: 5,
+        name: "Chicken Fried Rice",
+        category: "Rice",
+        price: 120,
+        image: "images/chicken-fried-rice.jpg",
+        description: "Wok-tossed rice with chicken and vegetables.",
+        tag: "Crowd fav"
+    },
+
+    {
+        id: 6,
+        name: "Egg Fried Rice",
+        category: "Rice",
+        price: 90,
+        image: "images/egg-fried-rice.jpg",
+        description: "Simple, satisfying and full of flavour.",
+        tag: "Quick bite"
+    },
+
+    {
+        id: 7,
+        name: "Masala Dosa",
+        category: "Breakfast",
+        price: 60,
+        image: "images/masala-dosa.jpg",
+        description: "Crispy dosa with a delicious potato filling.",
+        tag: "Classic"
+    },
+
+    {
+        id: 8,
+        name: "Idly",
+        category: "Breakfast",
+        price: 40,
+        image: "images/idly.jpg",
+        description: "Soft idlies served with chutney and sambar.",
+        tag: "Comfort food"
+    },
+
+    {
+        id: 9,
+        name: "Egg Puff",
+        category: "Snacks",
+        price: 25,
+        image: "images/egg-puff.jpg",
+        description: "Flaky pastry with a spicy egg filling.",
+        tag: "Snack time"
+    },
+
+    {
+        id: 10,
+        name: "Pani Puri",
+        category: "Snacks",
+        price: 40,
+        image: "images/pani-puri.jpg",
+        description: "Crispy puris packed with tangy goodness.",
+        tag: "Street fav"
+    },
+
+    {
+        id: 11,
+        name: "Mango Juice",
+        category: "Drinks",
+        price: 50,
+        image: "images/mango-juice.jpg",
+        description: "Sweet, refreshing mango goodness.",
+        tag: "Refreshing"
+    },
+
+    {
+        id: 12,
+        name: "Orange Juice",
+        category: "Drinks",
+        price: 45,
+        image: "images/orange-juice.jpg",
+        description: "A refreshing glass of citrus happiness.",
+        tag: "Fresh pick"
+    },
+
+    {
+        id: 13,
+        name: "Cold Coffee",
+        category: "Drinks",
+        price: 70,
+        image: "images/cold-coffee.jpg",
+        description: "Chilled coffee for your caffeine cravings.",
+        tag: "Study fuel"
+    },
+
+    {
+        id: 14,
+        name: "Chocolate Cake",
+        category: "Desserts",
+        price: 80,
+        image: "images/chocolate-cake.jpg",
+        description: "A rich chocolate treat for your sweet tooth.",
+        tag: "Sweet fix"
+    },
+
+    {
+        id: 15,
+        name: "Black Forest Cake",
+        category: "Desserts",
+        price: 90,
+        image: "images/black-forest-cake.jpg",
+        description: "Chocolate, cream and cherry goodness.",
+        tag: "Classic"
+    },
+
+    {
+        id: 16,
+        name: "Red Velvet Cake",
+        category: "Desserts",
+        price: 100,
+        image: "images/red-velvet-cake.jpg",
+        description: "Soft, velvety cake with creamy layers.",
+        tag: "Treat yourself"
+    }
+
 ];
 
 
-// 2. GET HTML ELEMENTS
-
-const categoryList = document.getElementById("categoryList");
-const foodContainer = document.getElementById("foodContainer");
-const foodSearch = document.getElementById("foodSearch");
-const menuResultCount = document.getElementById("menuResultCount");
-const emptyMenu = document.getElementById("emptyMenu");
-
-const cartCount = document.getElementById("cartCount");
-const cartItems = document.getElementById("cartItems");
-
-const subtotalElement = document.getElementById("subtotal");
-const gstElement = document.getElementById("gst");
-const discountElement = document.getElementById("discount");
-const totalElement = document.getElementById("total");
-
-const checkoutBtn = document.getElementById("checkoutBtn");
-
-const checkoutDialog = document.getElementById("checkoutDialog");
-const checkoutForm = document.getElementById("checkoutForm");
-const closeDialog = document.getElementById("closeDialog");
-const checkoutTotal = document.getElementById("checkoutTotal");
-
-const successDialog = document.getElementById("successDialog");
-const successMessage = document.getElementById("successMessage");
-const orderNumber = document.getElementById("orderNumber");
-const successTotal = document.getElementById("successTotal");
-const doneBtn = document.getElementById("doneBtn");
-
-const toast = document.getElementById("toast");
-
-
-// 3. VARIABLES
+/* 2. VARIABLES */
 
 let cart = [];
 
 let selectedCategory = "All";
 
-let currentTotal = 0;
+let searchText = "";
 
 let toastTimer;
 
 
-// 4. FORMAT CURRENCY
+/* 3. SELECT HTML ELEMENTS */
+
+const foodContainer = document.getElementById("foodContainer");
+
+const categoryList = document.getElementById("categoryList");
+
+const foodSearch = document.getElementById("foodSearch");
+
+const menuResultCount = document.getElementById("menuResultCount");
+
+const emptyMenu = document.getElementById("emptyMenu");
+
+const cartItems = document.getElementById("cartItems");
+
+const cartCount = document.getElementById("cartCount");
+
+const cartItemLabel = document.getElementById("cartItemLabel");
+
+const subtotalElement = document.getElementById("subtotal");
+
+const gstElement = document.getElementById("gst");
+
+const discountElement = document.getElementById("discount");
+
+const totalElement = document.getElementById("total");
+
+const checkoutButton = document.getElementById("checkoutBtn");
+
+const checkoutDialog = document.getElementById("checkoutDialog");
+
+const checkoutForm = document.getElementById("checkoutForm");
+
+const checkoutTotal = document.getElementById("checkoutTotal");
+
+const closeDialog = document.getElementById("closeDialog");
+
+const successDialog = document.getElementById("successDialog");
+
+const successMessage = document.getElementById("successMessage");
+
+const orderNumber = document.getElementById("orderNumber");
+
+const successTotal = document.getElementById("successTotal");
+
+const doneButton = document.getElementById("doneButton");
+
+const doneBtn = document.getElementById("doneBtn");
+
+const toast = document.getElementById("toast");
+
+
+/* 4. FORMAT CURRENCY */
 
 function formatCurrency(amount) {
-  return "₹" + amount.toFixed(2);
-}
 
-
-// 5. DISPLAY CATEGORIES
-
-function displayCategories() {
-
-  const categories = [
-    "All",
-    ...new Set(foodItems.map(item => item.category))
-  ];
-
-  categoryList.innerHTML = categories.map(category => {
-
-    return `
-      <button
-        class="category-button ${selectedCategory === category ? "active" : ""}"
-        data-category="${category}">
-        ${category}
-      </button>
-    `;
-
-  }).join("");
+    return "₹" + amount.toFixed(2);
 
 }
 
 
-// 6. CATEGORY FILTER
+/* 5. DISPLAY FOOD ITEMS */
 
-categoryList.addEventListener("click", function(event) {
+function displayFoodItems() {
 
-  const button = event.target.closest(".category-button");
+    const filteredItems = foodItems.filter(function(item) {
 
-  if (!button) return;
+        const matchesCategory =
+            selectedCategory === "All" ||
+            item.category === selectedCategory;
 
-  selectedCategory = button.dataset.category;
+        const matchesSearch =
+            item.name.toLowerCase().includes(searchText.toLowerCase()) ||
+            item.category.toLowerCase().includes(searchText.toLowerCase()) ||
+            item.description.toLowerCase().includes(searchText.toLowerCase());
 
-  displayCategories();
+        return matchesCategory && matchesSearch;
 
-  displayFood();
+    });
 
-});
-
-
-// 7. DISPLAY FOOD ITEMS
-
-function displayFood() {
-
-  const searchText = foodSearch.value.toLowerCase().trim();
-
-  const filteredFood = foodItems.filter(item => {
-
-    const matchesCategory =
-      selectedCategory === "All" ||
-      item.category === selectedCategory;
-
-    const matchesSearch =
-      item.name.toLowerCase().includes(searchText) ||
-      item.category.toLowerCase().includes(searchText);
-
-    return matchesCategory && matchesSearch;
-
-  });
-
-
-  menuResultCount.textContent =
-    `Showing ${filteredFood.length} delicious items`;
-
-
-  if (filteredFood.length === 0) {
 
     foodContainer.innerHTML = "";
 
-    emptyMenu.hidden = false;
 
-    return;
+    filteredItems.forEach(function(item) {
 
-  }
+        const foodCard = document.createElement("article");
 
-  emptyMenu.hidden = true;
+        foodCard.className = "food-card";
+
+        foodCard.innerHTML = `
+
+            <div class="food-image-wrap">
+
+                <img
+                    src="${item.image}"
+                    alt="${item.name}"
+                    class="food-image"
+                    loading="lazy"
+                >
+
+                <span class="food-tag">${item.tag}</span>
+
+            </div>
+
+            <div class="food-info">
+
+                <h3>${item.name}</h3>
+
+                <p class="food-description">
+                    ${item.description}
+                </p>
+
+                <div class="food-bottom">
+
+                    <span class="food-price">
+                        ${formatCurrency(item.price)}
+                    </span>
+
+                    <button
+                        class="add-button"
+                        data-id="${item.id}"
+                        type="button"
+                    >
+                        + Add
+                    </button>
+
+                </div>
+
+            </div>
+
+        `;
 
 
-  foodContainer.innerHTML = filteredFood.map(item => {
+        foodContainer.appendChild(foodCard);
 
-    return `
-
-      <article class="food-card">
-
-        <div class="food-image">
-
-          <img
-            src="${item.image}"
-            alt="${item.name}"
-            loading="lazy"
-            onerror="this.style.display='none'; this.parentElement.style.background='#e9e6dc';">
-
-          <span class="food-tag">${item.tag}</span>
-
-        </div>
+    });
 
 
-        <div class="food-info">
-
-          <h3>${item.name}</h3>
-
-          <p class="food-description">
-            ${item.description}
-          </p>
+    menuResultCount.textContent =
+        filteredItems.length + " delicious things";
 
 
-          <div class="food-bottom">
-
-            <span class="food-price">
-              ${formatCurrency(item.price)}
-            </span>
-
-            <button
-              class="add-button"
-              data-id="${item.id}">
-              + Add
-            </button>
-
-          </div>
-
-        </div>
-
-      </article>
-
-    `;
-
-  }).join("");
+    emptyMenu.hidden = filteredItems.length !== 0;
 
 }
 
 
-// 8. SEARCH FOOD
+/* 6. CATEGORY FILTER */
+
+categoryList.addEventListener("click", function(event) {
+
+    const button = event.target.closest(".category-button");
+
+    if (!button) return;
+
+
+    document.querySelectorAll(".category-button").forEach(function(btn) {
+
+        btn.classList.remove("active");
+
+    });
+
+
+    button.classList.add("active");
+
+
+    selectedCategory = button.dataset.category;
+
+    displayFoodItems();
+
+});
+
+
+/* 7. SEARCH FUNCTION */
 
 foodSearch.addEventListener("input", function() {
 
-  displayFood();
+    searchText = foodSearch.value.trim();
+
+    displayFoodItems();
 
 });
 
 
-// 9. ADD FOOD TO CART
+/* 8. ADD FOOD TO CART */
 
 foodContainer.addEventListener("click", function(event) {
 
-  const button = event.target.closest(".add-button");
+    const button = event.target.closest(".add-button");
 
-  if (!button) return;
-
-  const foodId = Number(button.dataset.id);
-
-  addToCart(foodId);
-
-});
+    if (!button) return;
 
 
-function addToCart(foodId) {
+    const foodId = Number(button.dataset.id);
 
-  const selectedFood = foodItems.find(item => item.id === foodId);
+    const selectedFood = foodItems.find(function(item) {
 
-  if (!selectedFood) return;
+        return item.id === foodId;
 
-
-  const existingItem = cart.find(item => item.id === foodId);
-
-
-  if (existingItem) {
-
-    existingItem.quantity++;
-
-  } else {
-
-    cart.push({
-      ...selectedFood,
-      quantity: 1
     });
 
-  }
+
+    if (!selectedFood) return;
 
 
-  updateCart();
+    const existingItem = cart.find(function(item) {
 
-  showToast(`${selectedFood.name} added to your cart!`);
+        return item.id === foodId;
 
-}
-
-
-// 10. DISPLAY CART
-
-function displayCart() {
-
-  if (cart.length === 0) {
-
-    cartItems.innerHTML = `
-
-      <div class="cart-empty">
-
-        <span>🥡</span>
-
-        <h3>Your cart is looking hungry.</h3>
-
-        <p>Add something delicious from the menu.</p>
-
-      </div>
-
-    `;
-
-    return;
-
-  }
+    });
 
 
-  cartItems.innerHTML = cart.map(item => {
+    if (existingItem) {
 
-    return `
+        existingItem.quantity++;
 
-      <div class="cart-item">
+    } else {
 
-        <img
-          src="${item.image}"
-          alt="${item.name}">
+        cart.push({
 
-        <div>
+            ...selectedFood,
 
-          <h4>${item.name}</h4>
+            quantity: 1
 
-          <p class="cart-item-price">
-            ${formatCurrency(item.price * item.quantity)}
-          </p>
-
-
-          <div class="quantity-controls">
-
-            <button
-              data-action="decrease"
-              data-id="${item.id}">
-              −
-            </button>
-
-            <span>${item.quantity}</span>
-
-            <button
-              data-action="increase"
-              data-id="${item.id}">
-              +
-            </button>
-
-          </div>
-
-        </div>
-
-
-        <button
-          class="remove-button"
-          data-action="remove"
-          data-id="${item.id}">
-          Remove
-        </button>
-
-      </div>
-
-    `;
-
-  }).join("");
-
-}
-
-
-// 11. INCREASE, DECREASE AND REMOVE ITEMS
-
-cartItems.addEventListener("click", function(event) {
-
-  const button = event.target.closest("button");
-
-  if (!button) return;
-
-
-  const foodId = Number(button.dataset.id);
-
-  const action = button.dataset.action;
-
-  const selectedItem = cart.find(item => item.id === foodId);
-
-  if (!selectedItem) return;
-
-
-  if (action === "increase") {
-
-    selectedItem.quantity++;
-
-  }
-
-
-  else if (action === "decrease") {
-
-    selectedItem.quantity--;
-
-    if (selectedItem.quantity <= 0) {
-
-      cart = cart.filter(item => item.id !== foodId);
+        });
 
     }
 
-  }
 
+    updateCart();
 
-  else if (action === "remove") {
-
-    cart = cart.filter(item => item.id !== foodId);
-
-    showToast("Item removed from cart.");
-
-  }
-
-
-  updateCart();
+    showToast(selectedFood.name + " added to your cart!");
 
 });
 
 
-// 12. CALCULATE BILL
+/* 9. DISPLAY CART */
+
+function displayCart() {
+
+    cartItems.innerHTML = "";
+
+
+    if (cart.length === 0) {
+
+        cartItems.innerHTML = `
+
+            <div class="cart-empty">
+
+                <span>🛒</span>
+
+                <h3>Your cart is taking a nap.</h3>
+
+                <p>Wake it up with something tasty.</p>
+
+                <a href="#menu">Explore the menu ↗</a>
+
+            </div>
+
+        `;
+
+        return;
+
+    }
+
+
+    cart.forEach(function(item) {
+
+        const cartItem = document.createElement("div");
+
+        cartItem.className = "cart-item";
+
+
+        cartItem.innerHTML = `
+
+            <img
+                src="${item.image}"
+                alt="${item.name}"
+            >
+
+            <div class="cart-item-info">
+
+                <h4>${item.name}</h4>
+
+                <p>${formatCurrency(item.price)} each</p>
+
+                <div class="quantity-controls">
+
+                    <button
+                        type="button"
+                        data-action="decrease"
+                        data-id="${item.id}"
+                        aria-label="Decrease quantity"
+                    >−</button>
+
+                    <span>${item.quantity}</span>
+
+                    <button
+                        type="button"
+                        data-action="increase"
+                        data-id="${item.id}"
+                        aria-label="Increase quantity"
+                    >+</button>
+
+                </div>
+
+            </div>
+
+            <div class="cart-item-price">
+
+                ${formatCurrency(item.price * item.quantity)}
+
+                <button
+                    type="button"
+                    class="remove-button"
+                    data-action="remove"
+                    data-id="${item.id}"
+                >
+                    Remove
+                </button>
+
+            </div>
+
+        `;
+
+
+        cartItems.appendChild(cartItem);
+
+    });
+
+}
+
+
+/* 10. CART QUANTITY AND REMOVE */
+
+cartItems.addEventListener("click", function(event) {
+
+    const button = event.target.closest("button[data-action]");
+
+    if (!button) return;
+
+
+    const foodId = Number(button.dataset.id);
+
+    const action = button.dataset.action;
+
+
+    const item = cart.find(function(cartItem) {
+
+        return cartItem.id === foodId;
+
+    });
+
+
+    if (!item) return;
+
+
+    if (action === "increase") {
+
+        item.quantity++;
+
+    }
+
+
+    if (action === "decrease") {
+
+        item.quantity--;
+
+        if (item.quantity <= 0) {
+
+            cart = cart.filter(function(cartItem) {
+
+                return cartItem.id !== foodId;
+
+            });
+
+        }
+
+    }
+
+
+    if (action === "remove") {
+
+        cart = cart.filter(function(cartItem) {
+
+            return cartItem.id !== foodId;
+
+        });
+
+        showToast("Item removed from your cart.");
+
+    }
+
+
+    updateCart();
+
+});
+
+
+/* 11. CALCULATE BILL */
 
 function calculateBill() {
 
-  const subtotal = cart.reduce((sum, item) => {
+    const subtotal = cart.reduce(function(total, item) {
 
-    return sum + item.price * item.quantity;
+        return total + (item.price * item.quantity);
 
-  }, 0);
-
-
-  const gst = subtotal * 0.05;
+    }, 0);
 
 
-  const discount = subtotal >= 500
-    ? subtotal * 0.10
-    : 0;
+    const gst = subtotal * 0.05;
 
 
-  const total = subtotal + gst - discount;
+    const discount = subtotal >= 500
+        ? subtotal * 0.10
+        : 0;
 
 
-  return {
-    subtotal,
-    gst,
-    discount,
-    total
-  };
-
-}
+    const total = subtotal + gst - discount;
 
 
-// 13. UPDATE BILLING
+    return {
 
-function updateBilling() {
+        subtotal: subtotal,
 
-  const bill = calculateBill();
+        gst: gst,
 
-  currentTotal = bill.total;
+        discount: discount,
 
+        total: total
 
-  subtotalElement.textContent =
-    formatCurrency(bill.subtotal);
-
-
-  gstElement.textContent =
-    formatCurrency(bill.gst);
-
-
-  discountElement.textContent =
-    "−" + formatCurrency(bill.discount);
-
-
-  totalElement.textContent =
-    formatCurrency(bill.total);
-
-
-  checkoutTotal.textContent =
-    formatCurrency(bill.total);
-
-
-  checkoutBtn.disabled = cart.length === 0;
-
-
-  const totalQuantity = cart.reduce((sum, item) => {
-
-    return sum + item.quantity;
-
-  }, 0);
-
-
-  cartCount.textContent =
-    `${totalQuantity} ${totalQuantity === 1 ? "item" : "items"}`;
+    };
 
 }
 
 
-// 14. UPDATE EVERYTHING
+/* 12. UPDATE BILL */
+
+function updateBill() {
+
+    const bill = calculateBill();
+
+
+    subtotalElement.textContent =
+        formatCurrency(bill.subtotal);
+
+
+    gstElement.textContent =
+        formatCurrency(bill.gst);
+
+
+    discountElement.textContent =
+        "−" + formatCurrency(bill.discount);
+
+
+    totalElement.textContent =
+        formatCurrency(bill.total);
+
+
+    checkoutTotal.textContent =
+        formatCurrency(bill.total);
+
+
+    checkoutButton.disabled = cart.length === 0;
+
+}
+
+
+/* 13. UPDATE COMPLETE CART */
 
 function updateCart() {
 
-  displayCart();
+    displayCart();
 
-  updateBilling();
+
+    const totalQuantity = cart.reduce(function(total, item) {
+
+        return total + item.quantity;
+
+    }, 0);
+
+
+    cartCount.textContent = totalQuantity;
+
+    cartItemLabel.textContent =
+        totalQuantity + (totalQuantity === 1 ? " item" : " items");
+
+
+    updateBill();
 
 }
 
 
-// 15. CHECKOUT BUTTON
+/* 14. CHECKOUT BUTTON */
 
-checkoutBtn.addEventListener("click", function() {
+checkoutButton.addEventListener("click", function() {
 
-  if (cart.length === 0) {
+    if (cart.length === 0) {
 
-    showToast("Your cart is empty!");
+        showToast("Your cart is empty!");
 
-    return;
+        return;
 
-  }
+    }
 
-  checkoutTotal.textContent = formatCurrency(currentTotal);
 
-  checkoutDialog.showModal();
+    checkoutTotal.textContent =
+        formatCurrency(calculateBill().total);
+
+
+    checkoutDialog.showModal();
 
 });
 
 
-// 16. CLOSE CHECKOUT DIALOG
+/* 15. CLOSE CHECKOUT DIALOG */
 
 closeDialog.addEventListener("click", function() {
 
-  checkoutDialog.close();
+    checkoutDialog.close();
 
 });
 
-
-// Close dialog when clicking outside
 
 checkoutDialog.addEventListener("click", function(event) {
 
-  if (event.target === checkoutDialog) {
+    if (event.target === checkoutDialog) {
 
-    checkoutDialog.close();
+        checkoutDialog.close();
 
-  }
+    }
 
 });
 
 
-// 17. PLACE ORDER
+/* 16. PLACE ORDER */
 
 checkoutForm.addEventListener("submit", function(event) {
 
-  event.preventDefault();
+    event.preventDefault();
 
 
-  if (cart.length === 0) {
+    if (cart.length === 0) {
 
-    showToast("Your cart is empty!");
+        showToast("Your cart is empty!");
+
+        checkoutDialog.close();
+
+        return;
+
+    }
+
+
+    const customer = document.getElementById("customerName").value.trim();
+
+    const student = document.getElementById("studentId").value.trim();
+
+    const pickup = document.getElementById("pickupLocation").value;
+
+    const note = document.getElementById("orderNote").value.trim();
+
+
+    if (!customer || !student || !pickup) {
+
+        showToast("Please complete all required details.");
+
+        return;
+
+    }
+
+
+    const bill = calculateBill();
+
+
+    const newOrder = {
+
+        orderId: "CC" + Date.now().toString().slice(-6),
+
+        customerName: customer,
+
+        studentId: student,
+
+        pickupLocation: pickup,
+
+        note: note,
+
+        items: cart.map(function(item) {
+
+            return {
+
+                name: item.name,
+
+                price: item.price,
+
+                quantity: item.quantity
+
+            };
+
+        }),
+
+        subtotal: bill.subtotal,
+
+        gst: bill.gst,
+
+        discount: bill.discount,
+
+        total: bill.total,
+
+        date: new Date().toLocaleString()
+
+    };
+
+
+    /* Save order receipt in localStorage */
+
+    let savedOrders = [];
+
+    try {
+
+        const storedOrders = localStorage.getItem("campusFoodOrders");
+
+        savedOrders = storedOrders ? JSON.parse(storedOrders) : [];
+
+        if (!Array.isArray(savedOrders)) {
+
+            savedOrders = [];
+
+        }
+
+    } catch (error) {
+
+        savedOrders = [];
+
+    }
+
+
+    savedOrders.push(newOrder);
+
+
+    try {
+
+        localStorage.setItem(
+            "campusFoodOrders",
+            JSON.stringify(savedOrders)
+        );
+
+    } catch (error) {
+
+        console.error("Could not save order:", error);
+
+        showToast("Order could not be saved in this browser.");
+
+        return;
+
+    }
+
+
+    /* Show success popup */
+
+    orderNumber.textContent = newOrder.orderId;
+
+    successTotal.textContent = formatCurrency(bill.total);
+
+
+    successMessage.textContent =
+        "Thanks, " + customer + "! Your order will be ready for pickup at " + pickup + ".";
+
 
     checkoutDialog.close();
 
-    return;
-
-  }
+    successDialog.showModal();
 
 
-  const customerName =
-    document.getElementById("customerName").value.trim();
+    /* Clear cart after successful order */
 
-  const studentId =
-    document.getElementById("studentId").value.trim();
+    cart = [];
 
-  const pickupLocation =
-    document.getElementById("pickupLocation").value;
-
-  const orderNote =
-    document.getElementById("orderNote").value.trim();
+    updateCart();
 
 
-  if (!customerName || !studentId || !pickupLocation) {
-
-    showToast("Please fill in all required details.");
-
-    return;
-
-  }
-
-
-  const bill = calculateBill();
-
-
-  const orderId =
-    "CC" + Date.now().toString().slice(-6);
-
-
-  const order = {
-
-    orderId: orderId,
-
-    customerName: customerName,
-
-    studentId: studentId,
-
-    pickupLocation: pickupLocation,
-
-    orderNote: orderNote,
-
-    items: cart.map(item => ({
-
-      id: item.id,
-
-      name: item.name,
-
-      price: item.price,
-
-      quantity: item.quantity
-
-    })),
-
-    subtotal: bill.subtotal,
-
-    gst: bill.gst,
-
-    discount: bill.discount,
-
-    total: bill.total,
-
-    orderDate: new Date().toLocaleString()
-
-  };
-
-
-  // Save order in browser storage
-
-  let previousOrders = [];
-
-  try {
-
-    previousOrders =
-      JSON.parse(localStorage.getItem("campusFoodOrders")) || [];
-
-  } catch (error) {
-
-    previousOrders = [];
-
-  }
-
-
-  previousOrders.push(order);
-
-
-  localStorage.setItem(
-    "campusFoodOrders",
-    JSON.stringify(previousOrders)
-  );
-
-
-  // Show confirmation
-
-  orderNumber.textContent = orderId;
-
-  successMessage.textContent =
-    `Thank you, ${customerName}! Your order will be ready for pickup at ${pickupLocation}.`;
-
-  successTotal.textContent =
-    formatCurrency(bill.total);
-
-
-  // Clear cart
-
-  cart = [];
-
-  updateCart();
-
-  checkoutForm.reset();
-
-
-  // Switch dialogs
-
-  checkoutDialog.close();
-
-  successDialog.showModal();
+    checkoutForm.reset();
 
 });
 
 
-// 18. CLOSE SUCCESS DIALOG
+/* 17. CLOSE SUCCESS DIALOG */
 
-doneBtn.addEventListener("click", function() {
+function closeSuccessDialog() {
 
-  successDialog.close();
+    successDialog.close();
 
-  showToast("Thanks for ordering with Campus Cravings!");
+    document.getElementById("menu").scrollIntoView({
 
-});
+        behavior: "smooth"
+
+    });
+
+}
+
+
+doneButton.addEventListener("click", closeSuccessDialog);
+
+doneBtn.addEventListener("click", closeSuccessDialog);
 
 
 successDialog.addEventListener("click", function(event) {
 
-  if (event.target === successDialog) {
+    if (event.target === successDialog) {
 
-    successDialog.close();
+        closeSuccessDialog();
 
-  }
+    }
 
 });
 
 
-// 19. TOAST NOTIFICATIONS
+/* 18. TOAST NOTIFICATIONS */
 
 function showToast(message) {
 
-  toast.textContent = message;
+    toast.textContent = message;
 
-  toast.classList.add("show");
-
-
-  clearTimeout(toastTimer);
+    toast.classList.add("show");
 
 
-  toastTimer = setTimeout(function() {
+    clearTimeout(toastTimer);
 
-    toast.classList.remove("show");
 
-  }, 2500);
+    toastTimer = setTimeout(function() {
+
+        toast.classList.remove("show");
+
+    }, 2500);
 
 }
 
 
-// 20. FOOTER YEAR
+/* 19. CURRENT YEAR */
 
 document.getElementById("year").textContent =
-  new Date().getFullYear();
+    new Date().getFullYear();
 
 
-// 21. INITIALIZE WEBSITE
+/* 20. INITIALIZE WEBSITE */
 
-displayCategories();
-
-displayFood();
+displayFoodItems();
 
 updateCart();
-
-console.log("Campus Cravings website loaded successfully!");
