@@ -1,412 +1,410 @@
 
 /* =========================================
-   1. FOOD MENU DATA
+   1. FOOD MENU
 ========================================= */
 
-// Each food item has an ID, name, category,
-// price, description and image.
-
 const foodItems = [
-
     {
         id: 1,
         name: "Chicken Biryani",
         category: "Biryani",
         price: 150,
-        description: "Aromatic rice layered with tender chicken.",
-        image: "https://images.unsplash.com/photo-1563379091339-03246963d51a?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1563379091339-03246963d51a?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 2,
         name: "Mutton Biryani",
         category: "Biryani",
         price: 200,
-        description: "Rich, slow-cooked biryani with bold spices.",
-        image: "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 3,
         name: "Veg Biryani",
         category: "Biryani",
         price: 100,
-        description: "Fragrant basmati rice with fresh vegetables.",
-        image: "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 4,
         name: "Egg Biryani",
         category: "Biryani",
         price: 120,
-        description: "Spiced rice served with a perfectly cooked egg.",
-        image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 5,
         name: "Chicken Fried Rice",
         category: "Fried Rice",
         price: 130,
-        description: "Wok-tossed rice with chicken and vegetables.",
-        image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 6,
         name: "Egg Fried Rice",
         category: "Fried Rice",
         price: 100,
-        description: "A campus classic with egg and spring onion.",
-        image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 7,
         name: "Veg Fried Rice",
         category: "Fried Rice",
         price: 80,
-        description: "Simple, satisfying rice with crunchy vegetables.",
-        image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 8,
         name: "Masala Dosa",
         category: "South Indian",
         price: 60,
-        description: "Crisp dosa with a warm potato masala filling.",
-        image: "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 9,
         name: "Plain Dosa",
         category: "South Indian",
         price: 40,
-        description: "Golden, crisp and delicious with chutney.",
-        image: "https://images.unsplash.com/photo-1589301760014-d929f3979cbc?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1589301760014-d929f3979cbc?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 10,
         name: "Idly",
         category: "South Indian",
         price: 30,
-        description: "Soft steamed idlis served with chutney.",
-        image: "https://images.unsplash.com/photo-1589301760014-d929f3979cbc?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1589301760014-d929f3979cbc?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 11,
         name: "Vada",
         category: "South Indian",
         price: 30,
-        description: "Crispy on the outside, soft in the middle.",
-        image: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 12,
         name: "Puri",
         category: "South Indian",
         price: 40,
-        description: "Fluffy puris with a comforting curry.",
-        image: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 13,
         name: "Plain Parota",
         category: "Parota",
         price: 40,
-        description: "Flaky layered parota, freshly prepared.",
-        image: "https://images.unsplash.com/photo-1626500155537-93690c24099e?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1626500155537-93690c24099e?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 14,
         name: "Egg Parota",
         category: "Parota",
         price: 60,
-        description: "A hearty parota with a delicious egg layer.",
-        image: "https://images.unsplash.com/photo-1626500155537-93690c24099e?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1626500155537-93690c24099e?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 15,
-        name: "Orange Juice",
-        category: "Juices",
-        price: 40,
-        description: "Bright, refreshing orange juice.",
-        image: "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=600&q=80"
+        name: "Egg Puff",
+        category: "Snacks",
+        price: 25,
+        image: "https://images.unsplash.com/photo-1608198093002-ad4e005484f1?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 16,
-        name: "Mango Juice",
-        category: "Juices",
-        price: 50,
-        description: "Sweet mango goodness in every sip.",
-        image: "https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&w=600&q=80"
+        name: "Veg Puff",
+        category: "Snacks",
+        price: 20,
+        image: "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=600&q=85"
     },
-
     {
         id: 17,
-        name: "Watermelon Juice",
-        category: "Juices",
-        price: 40,
-        description: "A cool and refreshing summer favourite.",
-        image: "https://images.unsplash.com/photo-1525385133512-2f3e0?auto=format&fit=crop&w=600&q=80"
-    },
-
-    {
-        id: 18,
-        name: "Fresh Juice",
-        category: "Juices",
-        price: 40,
-        description: "Freshly made juice to brighten your day.",
-        image: "https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=600&q=80"
-    },
-
-    {
-        id: 19,
         name: "Sandwich",
         category: "Snacks",
         price: 50,
-        description: "Toasted, cheesy and perfect between classes.",
-        image: "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=85"
     },
-
+    {
+        id: 18,
+        name: "Pani Puri",
+        category: "Street Food",
+        price: 40,
+        image: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=85"
+    },
+    {
+        id: 19,
+        name: "Samosa",
+        category: "Snacks",
+        price: 20,
+        image: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=85"
+    },
     {
         id: 20,
+        name: "Orange Juice",
+        category: "Cool Drinks",
+        price: 40,
+        image: "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=600&q=85"
+    },
+    {
+        id: 21,
+        name: "Mango Juice",
+        category: "Cool Drinks",
+        price: 50,
+        image: "https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&w=600&q=85"
+    },
+    {
+        id: 22,
+        name: "Watermelon Juice",
+        category: "Cool Drinks",
+        price: 40,
+        image: "https://images.unsplash.com/photo-1525385133512-2f3e0?auto=format&fit=crop&w=600&q=85"
+    },
+    {
+        id: 23,
+        name: "Cold Coffee",
+        category: "Cool Drinks",
+        price: 60,
+        image: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=85"
+    },
+    {
+        id: 24,
+        name: "Soft Drink",
+        category: "Cool Drinks",
+        price: 30,
+        image: "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=600&q=85"
+    },
+    {
+        id: 25,
         name: "Chocolate Ice Cream",
         category: "Desserts",
         price: 50,
-        description: "A scoop of rich chocolate happiness.",
-        image: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=85"
     },
-
     {
-        id: 21,
+        id: 26,
         name: "Vanilla Ice Cream",
         category: "Desserts",
         price: 40,
-        description: "Cool, creamy and timeless.",
-        image: "https://images.unsplash.com/photo-1501446529957-6226bd447c46?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1501446529957-6226bd447c46?auto=format&fit=crop&w=600&q=85"
     },
-
     {
-        id: 22,
-        name: "Chocolate Bar",
-        category: "Desserts",
-        price: 30,
-        description: "A little chocolate break for your day.",
-        image: "https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=600&q=80"
-    },
-
-    {
-        id: 23,
+        id: 27,
         name: "Chocolate Cake",
-        category: "Desserts",
+        category: "Cakes",
         price: 60,
-        description: "Soft chocolate cake for sweet cravings.",
-        image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=85"
     },
-
     {
-        id: 24,
+        id: 28,
         name: "Black Forest Cake",
-        category: "Desserts",
+        category: "Cakes",
         price: 70,
-        description: "Chocolate, cream and cherry in every bite.",
-        image: "https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=600&q=80"
+        image: "https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=600&q=85"
+    },
+    {
+        id: 29,
+        name: "Red Velvet Cake",
+        category: "Cakes",
+        price: 80,
+        image: "https://images.unsplash.com/photo-1616541823729-00fe0aacd32c?auto=format&fit=crop&w=600&q=85"
+    },
+    {
+        id: 30,
+        name: "Chocolate Pastry",
+        category: "Cakes",
+        price: 45,
+        image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=85"
     }
-
 ];
 
 
-
 /* =========================================
-   2. CART AND GLOBAL VARIABLES
+   2. VARIABLES
 ========================================= */
-
-// Map stores the food items added to the cart.
-// Each item is stored using its unique ID.
 
 const cart = new Map();
 
-// Initially, All categories are selected.
-
 let selectedCategory = "All";
+let toastTimer;
 
+const foodContainer = document.getElementById("foodContainer");
+const cartItemsContainer = document.getElementById("cartItems");
+const searchInput = document.getElementById("foodSearch");
+const categoryList = document.getElementById("categoryList");
+const emptyMenu = document.getElementById("emptyMenu");
 
-// Getting HTML elements using their IDs.
+const checkoutDialog = document.getElementById("checkoutDialog");
+const successDialog = document.getElementById("successDialog");
 
-const foodContainer =
-    document.getElementById("foodContainer");
-
-const cartItemsContainer =
-    document.getElementById("cartItems");
-
-const searchInput =
-    document.getElementById("foodSearch");
-
-const emptyMenu =
-    document.getElementById("emptyMenu");
-
-
-// Function to display prices in Indian currency.
-
-const money = amount => `₹${amount.toFixed(2)}`;
-
+const money = amount => "₹" + amount.toFixed(2);
 
 
 /* =========================================
-   3. DISPLAY FOOD MENU
+   3. POPUP NOTIFICATION
+========================================= */
+
+// Creates a notification popup for button actions.
+
+function showToast(message) {
+
+    let toast = document.getElementById("toastMessage");
+
+    if (!toast) {
+        toast = document.createElement("div");
+        toast.id = "toastMessage";
+        toast.className = "toast-message";
+        toast.setAttribute("role", "status");
+        document.body.appendChild(toast);
+    }
+
+    toast.textContent = message;
+    toast.classList.add("show");
+
+    clearTimeout(toastTimer);
+
+    toastTimer = setTimeout(() => {
+        toast.classList.remove("show");
+    }, 2200);
+}
+
+
+/* =========================================
+   4. CREATE CATEGORY BUTTONS
+========================================= */
+
+function renderCategories() {
+
+    const categories = [
+        "All",
+        ...new Set(foodItems.map(item => item.category))
+    ];
+
+    categoryList.innerHTML = categories.map(category => `
+        <button
+            type="button"
+            class="category-chip ${category === "All" ? "active" : ""}"
+            data-category="${category}">
+            ${category === "All" ? "All Items" : category}
+        </button>
+    `).join("");
+}
+
+
+/* =========================================
+   5. DISPLAY FOOD MENU
 ========================================= */
 
 function renderMenu() {
 
-    // Get the search text entered by the user.
-
     const query = searchInput.value.trim().toLowerCase();
 
+    const filteredItems = foodItems.filter(item => {
 
-    // Filter food based on category and search.
-
-    const filtered = foodItems.filter(item => {
-
-        const categoryMatch =
+        const matchesCategory =
             selectedCategory === "All" ||
             item.category === selectedCategory;
 
-        const searchMatch =
-            `${item.name} ${item.category} ${item.description}`
-                .toLowerCase()
-                .includes(query);
+        const matchesSearch =
+            item.name.toLowerCase().includes(query);
 
-        return categoryMatch && searchMatch;
-
+        return matchesCategory && matchesSearch;
     });
 
 
-    // Generate food cards dynamically.
+    if (filteredItems.length === 0) {
 
-    foodContainer.innerHTML = filtered.map(item => `
+        foodContainer.innerHTML = "";
+        emptyMenu.hidden = false;
 
-        <article class="food-card">
+        emptyMenu.textContent =
+            "Sorry, this item is currently unavailable. Please try another item.";
 
-            <div class="food-image">
+    } else {
 
-                <img
-                    src="${item.image}"
-                    alt="${item.name}"
-                    loading="lazy"
-                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/e7dfbd/073f31?text=Fresh+Food';">
+        emptyMenu.hidden = true;
 
-            </div>
+        foodContainer.innerHTML = filteredItems.map(item => `
 
+            <article class="food-card">
 
-            <div class="food-info">
+                <div class="food-image">
 
-                <span class="food-category">
-                    ${item.category}
-                </span>
-
-                <h3>${item.name}</h3>
-
-                <p>${item.description}</p>
-
-
-                <div class="food-bottom">
-
-                    <span class="food-price">
-                        ${money(item.price)}
-                    </span>
-
-                    <button
-                        class="add-button"
-                        type="button"
-                        data-add="${item.id}">
-
-                        ＋ ADD
-
-                    </button>
+                    <img
+                        src="${item.image}"
+                        alt="${item.name}"
+                        loading="lazy"
+                        onerror="this.onerror=null;this.src='https://placehold.co/600x400/f0f1e9/526b55?text=Food+Image';">
 
                 </div>
 
-            </div>
+                <div class="food-info">
 
-        </article>
+                    <span class="food-category">
+                        ${item.category}
+                    </span>
 
-    `).join("");
+                    <h3>${item.name}</h3>
 
+                    <div class="food-bottom">
 
-    // Show a message if no food matches.
+                        <span class="food-price">
+                            ${money(item.price)}
+                        </span>
 
-    emptyMenu.hidden = filtered.length !== 0;
+                        <button
+                            type="button"
+                            class="add-button"
+                            data-add="${item.id}">
+                            + ADD
+                        </button>
 
+                    </div>
 
-    // Display the number of available dishes.
+                </div>
+
+            </article>
+
+        `).join("");
+    }
 
     document.getElementById("menuResultCount").textContent =
-        `${filtered.length} ${filtered.length === 1 ? "DISH" : "DISHES"} TO MAKE YOUR DAY`;
-
+        `${filteredItems.length} ITEMS AVAILABLE`;
 }
 
 
-
 /* =========================================
-   4. ADD FOOD TO CART
+   6. ADD FOOD TO CART
 ========================================= */
 
 function addToCart(id) {
-
-    // Find the selected food item.
 
     const item = foodItems.find(food => food.id === id);
 
     if (!item) return;
 
+    if (cart.has(id)) {
 
-    // Check whether the item already exists in cart.
+        const currentItem = cart.get(id);
 
-    const current = cart.get(id);
+        currentItem.quantity++;
 
-
-    if (current) {
-
-        // If it exists, increase quantity.
-
-        cart.set(id, {
-            ...current,
-            quantity: current.quantity + 1
-        });
+        cart.set(id, currentItem);
 
     } else {
-
-        // Otherwise, add a new item.
 
         cart.set(id, {
             ...item,
             quantity: 1
         });
-
     }
-
-
-    // Refresh the cart and bill.
 
     renderCart();
 
+    showToast(item.name + " added to your cart!");
 }
 
 
-
 /* =========================================
-   5. INCREASE OR DECREASE QUANTITY
+   7. CHANGE QUANTITY
 ========================================= */
 
 function changeQuantity(id, change) {
@@ -415,83 +413,63 @@ function changeQuantity(id, change) {
 
     if (!item) return;
 
+    item.quantity += change;
 
-    const nextQuantity = item.quantity + change;
-
-
-    if (nextQuantity <= 0) {
-
-        // Remove item if quantity becomes zero.
+    if (item.quantity <= 0) {
 
         cart.delete(id);
 
+        showToast(item.name + " removed from your cart!");
+
     } else {
 
-        // Update the quantity.
+        cart.set(id, item);
 
-        cart.set(id, {
-            ...item,
-            quantity: nextQuantity
-        });
-
+        showToast(
+            item.name + " quantity updated to " + item.quantity
+        );
     }
 
-
     renderCart();
-
 }
 
 
-
 /* =========================================
-   6. REMOVE ITEM FROM CART
+   8. REMOVE ITEM
 ========================================= */
 
 function removeFromCart(id) {
 
-    // Delete the selected food item.
+    const item = cart.get(id);
+
+    if (!item) return;
 
     cart.delete(id);
 
-
-    // Update cart and billing.
-
     renderCart();
 
+    showToast(item.name + " removed from your cart!");
 }
 
 
-
 /* =========================================
-   7. CALCULATE BILL
+   9. BILL CALCULATION
 ========================================= */
 
 function calculateBill() {
 
-    // Calculate subtotal.
+    let subtotal = 0;
 
-    const subtotal = [...cart.values()].reduce(
-        (sum, item) =>
-            sum + item.price * item.quantity,
-        0
-    );
-
-
-    // Calculate 5% GST.
+    cart.forEach(item => {
+        subtotal += item.price * item.quantity;
+    });
 
     const gst = subtotal * 0.05;
-
-
-    // Apply 10% discount if subtotal is ₹500 or more.
 
     const discount =
         subtotal >= 500 ? subtotal * 0.10 : 0;
 
-
-    // Calculate final amount.
-
     const total = subtotal + gst - discount;
-
 
     return {
         subtotal,
@@ -499,44 +477,28 @@ function calculateBill() {
         discount,
         total
     };
-
 }
 
 
-
 /* =========================================
-   8. DISPLAY CART AND UPDATE BILL
+   10. DISPLAY CART AND BILL
 ========================================= */
 
 function renderCart() {
 
-    // Convert cart values into an array.
-
     const items = [...cart.values()];
-
-
-    // Calculate total number of food items.
 
     const totalQuantity = items.reduce(
         (sum, item) => sum + item.quantity,
         0
     );
 
-
-    // Update cart count in header.
-
     document.getElementById("cartCount").textContent =
         totalQuantity;
 
-
-    // Update item count in cart section.
-
     document.getElementById("cartItemLabel").textContent =
-        `${totalQuantity} ${totalQuantity === 1 ? "item" : "items"}`;
+        totalQuantity + (totalQuantity === 1 ? " item" : " items");
 
-
-
-    // Check whether the cart is empty.
 
     if (items.length === 0) {
 
@@ -546,21 +508,17 @@ function renderCart() {
 
                 <span>✳</span>
 
-                <h4>Your basket is waiting.</h4>
+                <h4>Your basket is empty.</h4>
 
-                <p>
-                    Add something delicious from the menu.
-                </p>
+                <p>Add something delicious from the menu.</p>
 
-                <a href="#menu">Browse Menu ↗</a>
+                <a href="#menu">Browse Menu</a>
 
             </div>
 
         `;
 
     } else {
-
-        // Display all items in the cart.
 
         cartItemsContainer.innerHTML = items.map(item => `
 
@@ -573,52 +531,37 @@ function renderCart() {
                     </div>
 
                     <div class="cart-food-price">
-
-                        ${money(item.price)} each ·
-                        ${money(item.price * item.quantity)}
-
+                        ${money(item.price)} × ${item.quantity}
+                        = ${money(item.price * item.quantity)}
                     </div>
 
                 </div>
 
-
                 <div class="cart-actions">
 
                     <button
-                        class="qty-btn"
                         type="button"
-                        data-minus="${item.id}"
-                        aria-label="Decrease ${item.name}">
-
+                        class="qty-btn"
+                        data-minus="${item.id}">
                         −
-
                     </button>
-
 
                     <span class="qty-number">
                         ${item.quantity}
                     </span>
 
-
                     <button
-                        class="qty-btn"
                         type="button"
-                        data-plus="${item.id}"
-                        aria-label="Increase ${item.name}">
-
-                        ＋
-
+                        class="qty-btn"
+                        data-plus="${item.id}">
+                        +
                     </button>
 
-
                     <button
-                        class="remove-btn"
                         type="button"
-                        data-remove="${item.id}"
-                        aria-label="Remove ${item.name}">
-
+                        class="remove-btn"
+                        data-remove="${item.id}">
                         ×
-
                     </button>
 
                 </div>
@@ -626,17 +569,10 @@ function renderCart() {
             </div>
 
         `).join("");
-
     }
 
 
-
-    // Calculate the latest bill.
-
     const bill = calculateBill();
-
-
-    // Update all billing values.
 
     document.getElementById("subtotal").textContent =
         money(bill.subtotal);
@@ -645,207 +581,149 @@ function renderCart() {
         money(bill.gst);
 
     document.getElementById("discount").textContent =
-        `−${money(bill.discount)}`;
+        "−" + money(bill.discount);
 
     document.getElementById("total").textContent =
         money(bill.total);
 
-
-    // Enable checkout only when cart contains items.
-
-    document.getElementById("checkoutBtn").disabled =
-        items.length === 0;
-
-
-    // Update checkout popup total.
-
     document.getElementById("checkoutTotal").textContent =
         money(bill.total);
 
+    document.getElementById("checkoutBtn").disabled =
+        cart.size === 0;
 }
 
 
-
 /* =========================================
-   9. ADD TO CART BUTTON EVENT
+   11. FOOD BUTTON EVENTS
 ========================================= */
-
-// Event delegation:
-// One event listener handles all dynamically
-// generated Add buttons.
 
 foodContainer.addEventListener("click", function(event) {
 
     const button = event.target.closest("[data-add]");
 
-    if (button) {
+    if (!button) return;
 
-        const id = Number(button.dataset.add);
+    const id = Number(button.dataset.add);
 
-        addToCart(id);
-
-    }
-
+    addToCart(id);
 });
 
 
-
 /* =========================================
-   10. CART BUTTON EVENTS
+   12. CART BUTTON EVENTS
 ========================================= */
-
-// Handle increase, decrease and remove buttons.
 
 cartItemsContainer.addEventListener("click", function(event) {
 
-    const plus = event.target.closest("[data-plus]");
+    const plusButton = event.target.closest("[data-plus]");
+    const minusButton = event.target.closest("[data-minus]");
+    const removeButton = event.target.closest("[data-remove]");
 
-    const minus = event.target.closest("[data-minus]");
-
-    const remove = event.target.closest("[data-remove]");
-
-
-    if (plus) {
-
-        changeQuantity(Number(plus.dataset.plus), 1);
-
+    if (plusButton) {
+        changeQuantity(Number(plusButton.dataset.plus), 1);
     }
 
-
-    if (minus) {
-
-        changeQuantity(Number(minus.dataset.minus), -1);
-
+    if (minusButton) {
+        changeQuantity(Number(minusButton.dataset.minus), -1);
     }
 
-
-    if (remove) {
-
-        removeFromCart(Number(remove.dataset.remove));
-
+    if (removeButton) {
+        removeFromCart(Number(removeButton.dataset.remove));
     }
-
 });
 
 
-
 /* =========================================
-   11. CATEGORY FILTER
+   13. CATEGORY FILTER
 ========================================= */
 
-document.getElementById("categoryList")
-    .addEventListener("click", function(event) {
+categoryList.addEventListener("click", function(event) {
 
-        const button = event.target.closest("[data-category]");
+    const button = event.target.closest("[data-category]");
 
-        if (!button) return;
+    if (!button) return;
 
+    selectedCategory = button.dataset.category;
 
-        // Get selected category.
-
-        selectedCategory = button.dataset.category;
-
-
-        // Highlight the active category button.
-
-        document.querySelectorAll(".category-chip")
-            .forEach(chip => {
-
-                chip.classList.toggle(
-                    "active",
-                    chip === button
-                );
-
-            });
-
-
-        // Refresh menu.
-
-        renderMenu();
-
+    document.querySelectorAll(".category-chip").forEach(chip => {
+        chip.classList.toggle("active", chip === button);
     });
 
+    renderMenu();
+
+    showToast(
+        selectedCategory === "All"
+            ? "Showing all food items"
+            : "Showing " + selectedCategory
+    );
+});
 
 
 /* =========================================
-   12. SEARCH FOOD
+   14. SEARCH FOOD
 ========================================= */
 
-// Update menu whenever user types.
+searchInput.addEventListener("input", function() {
 
-searchInput.addEventListener("input", renderMenu);
+    selectedCategory = "All";
 
+    document.querySelectorAll(".category-chip").forEach(chip => {
+        chip.classList.toggle(
+            "active",
+            chip.dataset.category === "All"
+        );
+    });
+
+    renderMenu();
+});
 
 
 /* =========================================
-   13. CHECKOUT POPUP
+   15. OPEN CHECKOUT
 ========================================= */
-
-const checkoutDialog =
-    document.getElementById("checkoutDialog");
-
-const successDialog =
-    document.getElementById("successDialog");
-
-
-// Open checkout popup.
 
 document.getElementById("checkoutBtn")
     .addEventListener("click", function() {
 
-        // Do not open checkout if cart is empty.
-
-        if (cart.size === 0) return;
-
-
-        // Update final amount.
+        if (cart.size === 0) {
+            showToast("Please add food to your cart first.");
+            return;
+        }
 
         document.getElementById("checkoutTotal").textContent =
             money(calculateBill().total);
 
-
         checkoutDialog.showModal();
-
     });
 
 
-// Close checkout popup.
+/* =========================================
+   16. CLOSE CHECKOUT
+========================================= */
 
 document.getElementById("closeDialog")
     .addEventListener("click", function() {
 
         checkoutDialog.close();
 
+        showToast("Checkout closed.");
     });
 
 
-
 /* =========================================
-   14. PLACE ORDER
+   17. PLACE ORDER
 ========================================= */
 
 document.getElementById("checkoutForm")
     .addEventListener("submit", function(event) {
 
-        // Prevent page refresh.
-
         event.preventDefault();
-
-
-        // Check cart.
 
         if (cart.size === 0) return;
 
+        if (!this.reportValidity()) return;
 
-        const form = event.currentTarget;
-
-
-        // Validate required form fields.
-
-        if (!form.reportValidity()) return;
-
-
-        // Get customer information.
 
         const customerName =
             document.getElementById("customerName").value.trim();
@@ -859,117 +737,79 @@ document.getElementById("checkoutForm")
         const orderNote =
             document.getElementById("orderNote").value.trim();
 
-
-        // Calculate final bill.
-
         const bill = calculateBill();
 
-
-        // Generate a unique order number.
-
         const orderCode =
-            `CFC-${Date.now().toString().slice(-6)}`;
+            "CFC-" + Date.now().toString().slice(-6);
 
-
-
-        // Display order number.
-
-        document.getElementById("orderNumber").textContent =
-            orderCode;
-
-
-        // Display total amount.
-
-        document.getElementById("successTotal").textContent =
-            money(bill.total);
-
-
-        // Display confirmation message.
-
-        document.getElementById("successMessage").textContent =
-            `Thank you, ${customerName}! Your order has been placed for pickup at ${pickupLocation}. Please show your order number at the counter.`;
-
-
-
-        // Create order receipt.
 
         const receipt = {
 
-            orderCode: orderCode,
-
-            customerName: customerName,
-
-            studentId: studentId,
-
-            pickupLocation: pickupLocation,
-
-            note: orderNote,
+            orderCode,
+            customerName,
+            studentId,
+            pickupLocation,
+            orderNote,
 
             items: [...cart.values()],
 
-            bill: bill,
+            bill,
 
             placedAt: new Date().toISOString()
-
         };
 
 
-        // Save order in browser local storage.
+        // Save order receipt in browser.
 
         try {
 
-            const previousOrders = JSON.parse(
+            const oldOrders = JSON.parse(
                 localStorage.getItem("campusFoodOrders") || "[]"
             );
 
-            previousOrders.push(receipt);
+            oldOrders.push(receipt);
 
             localStorage.setItem(
                 "campusFoodOrders",
-                JSON.stringify(previousOrders)
+                JSON.stringify(oldOrders)
             );
 
         } catch (error) {
 
-            console.warn(
-                "Order could not be saved to browser storage.",
-                error
-            );
-
+            console.error("Could not save order:", error);
         }
 
 
+        // Display order confirmation.
 
-        // Close checkout popup.
+        document.getElementById("orderNumber").textContent =
+            orderCode;
 
-        checkoutDialog.close();
+        document.getElementById("successTotal").textContent =
+            money(bill.total);
+
+        document.getElementById("successMessage").textContent =
+            "Thank you, " + customerName +
+            "! Your order has been placed successfully. " +
+            "Collect it from " + pickupLocation + ".";
 
 
-        // Open success popup.
-
-        successDialog.showModal();
-
-
-        // Empty cart after successful order.
+        // Clear cart only after placing the order.
 
         cart.clear();
 
-
-        // Update cart and billing.
-
         renderCart();
 
+        this.reset();
 
-        // Reset checkout form.
+        checkoutDialog.close();
 
-        form.reset();
-
+        successDialog.showModal();
     });
 
 
-
 /* =========================================
-   15. CLOSE SUCCESS POPUP
+   18. CLOSE SUCCESS POPUP
 ========================================= */
 
 document.getElementById("doneBtn")
@@ -977,28 +817,24 @@ document.getElementById("doneBtn")
 
         successDialog.close();
 
+        showToast("Thank you! Visit us again.");
     });
 
 
-
 /* =========================================
-   16. DISPLAY CURRENT YEAR
+   19. FOOTER YEAR
 ========================================= */
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
 
 
-
 /* =========================================
-   17. INITIALIZE WEBSITE
+   20. START WEBSITE
 ========================================= */
 
-// Display food menu when website loads.
+renderCategories();
 
 renderMenu();
-
-
-// Display empty cart and initial bill.
 
 renderCart();
