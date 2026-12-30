@@ -1,607 +1,195 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Campus Food Court — fresh favourites, easy ordering.">
-
-    <title>Campus Food Court | Good Food, Good Mood</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- JavaScript -->
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Cravings | Food Court</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
 
-<div class="site-shell">
+  <header class="site-header">
+    <a href="#" class="brand">
+      <span class="brand-mark">C.</span>
+      <span>campus<span class="brand-light">cravings</span></span>
+    </a>
 
-    <!-- HEADER -->
-    <header class="site-header">
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#cart">Your cart</a>
+    </nav>
 
-        <a class="brand" href="#home">
-            <span class="brand-mark">✳</span>
-            <span>CAMPUS <b>FOOD COURT</b></span>
-        </a>
+    <a href="#menu" class="header-order">
+      Order now <span>↗</span>
+    </a>
+  </header>
 
-        <nav class="main-nav">
-            <a href="#home">Home</a>
-            <a href="#menu">Our Menu</a>
-            <a href="#how-it-works">How It Works</a>
-        </nav>
-
-        <a class="cart-link" href="#order">
-            <span>My Order</span>
-            <span class="cart-count" id="cartCount">0</span>
-        </a>
-
-    </header>
-
-
-    <!-- HERO SECTION -->
-    <main>
-
+  <main>
     <section class="hero" id="home">
-
-        <div class="hero-copy">
-
-            <p class="eyebrow">
-                <span class="eyebrow-line"></span>
-                MADE FOR CAMPUS DAYS
-            </p>
-
-            <h1>
-                GOOD FOOD.<br>
-                <em>GOOD MOOD.</em>
-            </h1>
-
-            <p class="hero-description">
-                Your campus cravings, made fresh and served
-                with a little extra love.
-            </p>
-
-            <a class="cream-button" href="#menu">
-                Explore the menu <span>↘</span>
-            </a>
-
-            <div class="hero-note">
-                <span class="note-star">✳</span>
-
-                <span>
-                    Freshly prepared<br>
-                    Just a few clicks away
-                </span>
-            </div>
-
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> THE CAMPUS FOOD EXPERIENCE</p>
+        <h1>Good food.<br>Great <span>breaks.</span></h1>
+        <p class="hero-description">
+          Between lectures, deadlines and dreams — there's always time
+          for something delicious.
+        </p>
+        <a href="#menu" class="primary-button">Explore the menu <span>→</span></a>
+        <div class="hero-note">
+          <span>✳</span> Made for hungry minds.
         </div>
+      </div>
 
-
-        <div class="hero-art">
-
-            <div class="hero-circle circle-one"></div>
-            <div class="hero-circle circle-two"></div>
-
-            <div class="hero-photo">
-                <img
-                    src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1000&q=85"
-                    alt="Freshly baked pizza">
-            </div>
-
-            <span class="hero-sticker">
-                HUNGRY?<br>
-                WE GOT YOU.
-            </span>
-
-            <span class="hero-doodle">✳</span>
-
+      <div class="hero-image-wrap">
+        <img src="images/chicken-biryani.jpg" alt="Chicken biryani">
+        <div class="image-label">
+          <span>STUDENT FAVOURITE</span>
+          <strong>Today's mood: Delicious.</strong>
         </div>
-
-        <div class="hero-bottom">
-            <span>01 / FRESH BITES</span>
-            <span>SCROLL TO EXPLORE ↓</span>
-        </div>
-
+        <span class="hero-sticker">GOOD<br>FOOD<br>CLUB ✳</span>
+      </div>
     </section>
 
-
-    <!-- MENU SECTION -->
     <section class="menu-section" id="menu">
-
-        <div class="section-heading">
-
-            <div>
-
-                <p class="eyebrow">
-                    <span class="eyebrow-line"></span>
-                    SOMETHING DELICIOUS
-                </p>
-
-                <h2>
-                    OUR <span>MENU</span><sup>✳</sup>
-                </h2>
-
-            </div>
-
-            <p class="section-intro">
-                From comfort classics to little treats —
-                find your next favourite.
-            </p>
-
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">WHAT'S COOKING?</p>
+          <h2>Find your <span>craving.</span></h2>
         </div>
+        <p class="section-side-text">Fresh picks for your<br>next campus break.</p>
+      </div>
 
+      <div class="menu-tools">
+        <div class="category-list" id="categoryList"></div>
+        <input type="search" id="foodSearch" placeholder="Search your favourites...">
+      </div>
 
-        <!-- SEARCH AND CATEGORY FILTERS -->
-        <div class="menu-tools">
-
-            <div class="category-list" id="categoryList">
-
-                <button class="category-chip active"
-                    data-category="All" type="button">
-                    All Items
-                </button>
-
-                <button class="category-chip"
-                    data-category="Biryani" type="button">
-                    Biryani
-                </button>
-
-                <button class="category-chip"
-                    data-category="Fried Rice" type="button">
-                    Fried Rice
-                </button>
-
-                <button class="category-chip"
-                    data-category="South Indian" type="button">
-                    South Indian
-                </button>
-
-                <button class="category-chip"
-                    data-category="Parota" type="button">
-                    Parota
-                </button>
-
-                <button class="category-chip"
-                    data-category="Juices" type="button">
-                    Juices
-                </button>
-
-                <button class="category-chip"
-                    data-category="Desserts" type="button">
-                    Desserts
-                </button>
-
-            </div>
-
-
-            <label class="search-box">
-
-                <span>⌕</span>
-
-                <input
-                    type="search"
-                    id="foodSearch"
-                    placeholder="Search your cravings..."
-                    autocomplete="off">
-
-            </label>
-
-        </div>
-
-
-        <div class="menu-meta">
-
-            <span id="menuResultCount">
-                OUR CAMPUS FAVOURITES
-            </span>
-
-            <span>GOOD FOOD, NO FUSS.</span>
-
-        </div>
-
-
-        <!-- FOOD ITEMS ARE GENERATED USING JAVASCRIPT -->
-        <div class="menu-grid" id="foodContainer"></div>
-
-        <p class="empty-menu" id="emptyMenu" hidden>
-            No dishes found. Try another search or category.
-        </p>
-
+      <p class="result-count" id="menuResultCount"></p>
+      <div class="food-grid" id="foodContainer"></div>
+      <div class="empty-menu" id="emptyMenu" hidden>
+        No food found. Try another search!
+      </div>
     </section>
 
-
-    <!-- CART AND BILLING SECTION -->
-    <section class="order-section" id="order">
-
-        <div class="order-heading">
-
-            <p class="eyebrow">
-                <span class="eyebrow-line"></span>
-                YOUR CRAVINGS, COLLECTED
-            </p>
-
-            <h2>
-                YOUR <span>ORDER</span>
-            </h2>
-
-            <p>
-                Take a look at your basket before checking out.
-            </p>
-
+    <section class="order-section" id="cart">
+      <div class="order-heading">
+        <div>
+          <p class="eyebrow">YOUR LITTLE FEAST</p>
+          <h2>Your <span>order.</span></h2>
         </div>
+        <div class="cart-count" id="cartCount">0 items</div>
+      </div>
 
-
-        <div class="order-layout">
-
-            <!-- SHOPPING CART -->
-            <div class="cart-panel">
-
-                <div class="panel-top">
-
-                    <h3>Your Basket</h3>
-
-                    <span id="cartItemLabel">0 items</span>
-
-                </div>
-
-                <div id="cartItems" class="cart-items">
-
-                    <div class="cart-empty">
-
-                        <span>✳</span>
-
-                        <h4>Your basket is waiting.</h4>
-
-                        <p>
-                            Add something delicious from the menu.
-                        </p>
-
-                        <a href="#menu">Browse Menu ↗</a>
-
-                    </div>
-
-                </div>
-
+      <div class="order-layout">
+        <div class="cart-panel">
+          <div class="panel-heading">
+            <h3>What's in your bag?</h3>
+            <span>✳</span>
+          </div>
+          <div id="cartItems" class="cart-items">
+            <div class="cart-empty">
+              <span>🥡</span>
+              <h3>Your cart is looking hungry.</h3>
+              <p>Add something delicious from the menu.</p>
             </div>
-
-
-            <!-- BILLING -->
-            <aside class="bill-panel">
-
-                <div class="panel-top">
-
-                    <h3>Bill Details</h3>
-
-                    <span>INR / ₹</span>
-
-                </div>
-
-
-                <div class="bill-row">
-
-                    <span>Subtotal</span>
-
-                    <strong id="subtotal">₹0.00</strong>
-
-                </div>
-
-
-                <div class="bill-row">
-
-                    <span>GST (5%)</span>
-
-                    <strong id="gst">₹0.00</strong>
-
-                </div>
-
-
-                <div class="bill-row discount-row">
-
-                    <span>
-                        Campus Offer
-                        <small>(10% off above ₹500)</small>
-                    </span>
-
-                    <strong id="discount">−₹0.00</strong>
-
-                </div>
-
-
-                <div class="bill-total">
-
-                    <span>Total to Pay</span>
-
-                    <strong id="total">₹0.00</strong>
-
-                </div>
-
-
-                <p class="bill-note">
-                    Your discount is applied automatically
-                    when your subtotal reaches ₹500.
-                </p>
-
-
-                <button
-                    class="checkout-button"
-                    id="checkoutBtn"
-                    type="button"
-                    disabled>
-
-                    Continue to Checkout <span>↗</span>
-
-                </button>
-
-
-                <p class="secure-note">
-                    ✳ Review your order before placing it.
-                </p>
-
-            </aside>
-
+          </div>
         </div>
 
+        <div class="billing-panel">
+          <p class="eyebrow">THE TOTAL DAMAGE</p>
+          <h3>Bill summary</h3>
+
+          <div class="bill-line">
+            <span>Subtotal</span>
+            <strong id="subtotal">₹0.00</strong>
+          </div>
+          <div class="bill-line">
+            <span>GST (5%)</span>
+            <strong id="gst">₹0.00</strong>
+          </div>
+          <div class="bill-line discount-line">
+            <span>Discount</span>
+            <strong id="discount">−₹0.00</strong>
+          </div>
+
+          <div class="bill-total">
+            <span>Total payable</span>
+            <strong id="total">₹0.00</strong>
+          </div>
+
+          <p class="discount-note">Get 10% off when your subtotal reaches ₹500!</p>
+          <button id="checkoutBtn" class="checkout-button" disabled>
+            Proceed to checkout <span>→</span>
+          </button>
+          <p class="secure-note">✳ Made with love, served on campus.</p>
+        </div>
+      </div>
     </section>
-
-
-    <!-- HOW IT WORKS -->
-    <section class="how-section" id="how-it-works">
-
-        <p class="eyebrow">
-            <span class="eyebrow-line"></span>
-            EASY AS ONE, TWO, THREE
-        </p>
-
-        <h2>
-            HUNGRY? <span>HERE'S HOW.</span>
-        </h2>
-
-
-        <div class="steps">
-
-            <article>
-
-                <span>01</span>
-
-                <h3>Pick Your Plate</h3>
-
-                <p>
-                    Explore the menu and add your favourites
-                    to the basket.
-                </p>
-
-            </article>
-
-
-            <article>
-
-                <span>02</span>
-
-                <h3>Check Your Bill</h3>
-
-                <p>
-                    See your subtotal, GST, offers and
-                    final amount instantly.
-                </p>
-
-            </article>
-
-
-            <article>
-
-                <span>03</span>
-
-                <h3>Place Your Order</h3>
-
-                <p>
-                    Enter your details and get your
-                    order confirmation.
-                </p>
-
-            </article>
-
-        </div>
-
-    </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer class="site-footer">
-
-        <a class="brand footer-brand" href="#home">
-
-            <span class="brand-mark">✳</span>
-
-            <span>CAMPUS <b>FOOD COURT</b></span>
-
-        </a>
-
-        <p>Good food makes campus days better.</p>
-
-        <a href="#home">BACK TO TOP ↑</a>
-
-        <small>
-            © <span id="year"></span> Campus Food Court
-        </small>
-
-    </footer>
-
-</div>
-
-
-<!-- CHECKOUT POPUP -->
-<dialog class="checkout-dialog" id="checkoutDialog">
-
-    <form id="checkoutForm" class="checkout-form">
-
-        <button
-            class="dialog-close"
-            type="button"
-            id="closeDialog"
-            aria-label="Close checkout">
-            ×
-        </button>
-
-
-        <p class="eyebrow">
-            <span class="eyebrow-line"></span>
-            ALMOST THERE
-        </p>
-
-
-        <h2>
-            PLACE YOUR <span>ORDER</span>
-        </h2>
-
-
-        <p class="dialog-intro">
-            Tell us where to find you on campus.
-        </p>
-
-
-        <label for="customerName">
-            Your Name
-        </label>
-
-        <input
-            id="customerName"
-            name="customerName"
-            type="text"
-            placeholder="Enter your name"
-            required
-            maxlength="60">
-
-
-        <label for="studentId">
-            Student ID / Roll Number
-        </label>
-
-        <input
-            id="studentId"
-            name="studentId"
-            type="text"
-            placeholder="Enter your ID"
-            required
-            maxlength="30">
-
-
-        <label for="pickupLocation">
-            Pickup Location
-        </label>
-
-        <select
-            id="pickupLocation"
-            name="pickupLocation"
-            required>
-
-            <option value="">Choose a pickup point</option>
-
-            <option>Main Food Court</option>
-
-            <option>Hostel Block</option>
-
-            <option>Academic Block</option>
-
-        </select>
-
-
-        <label for="orderNote">
-            Order Note <span>(optional)</span>
-        </label>
-
-        <textarea
-            id="orderNote"
-            name="orderNote"
-            rows="2"
-            placeholder="Any special instructions?">
-        </textarea>
-
-
-        <div class="checkout-summary">
-
-            <span>Amount Payable</span>
-
-            <strong id="checkoutTotal">₹0.00</strong>
-
-        </div>
-
-
-        <button class="checkout-button" type="submit">
-
-            Place My Order <span>↗</span>
-
-        </button>
-
-
-        <p class="payment-note">
-            Demo checkout: payment is collected at the food court.
-        </p>
-
+  </main>
+
+  <footer>
+    <a href="#" class="brand footer-brand">
+      <span class="brand-mark">C.</span>
+      <span>campus<span class="brand-light">cravings</span></span>
+    </a>
+    <p>Good food makes good days. © <span id="year"></span></p>
+  </footer>
+
+  <dialog id="checkoutDialog" class="checkout-dialog">
+    <form id="checkoutForm">
+      <button type="button" id="closeDialog" class="close-button">×</button>
+      <p class="eyebrow">ALMOST THERE!</p>
+      <h2>Let's get your <span>order.</span></h2>
+
+      <label for="customerName">Your name</label>
+      <input id="customerName" name="customerName" type="text" required placeholder="Enter your name">
+
+      <label for="studentId">Student ID</label>
+      <input id="studentId" name="studentId" type="text" required placeholder="Enter your student ID">
+
+      <label for="pickupLocation">Pickup location</label>
+      <select id="pickupLocation" name="pickupLocation" required>
+        <option value="">Choose pickup location</option>
+        <option value="Main Canteen">Main Canteen</option>
+        <option value="Food Court">Food Court</option>
+        <option value="College Cafeteria">College Cafeteria</option>
+      </select>
+
+      <label for="orderNote">Special instructions (optional)</label>
+      <textarea id="orderNote" name="orderNote" rows="3" placeholder="Anything we should know?"></textarea>
+
+      <div class="dialog-total">
+        <span>Amount to pay</span>
+        <strong id="checkoutTotal">₹0.00</strong>
+      </div>
+
+      <button type="submit" class="checkout-button">Place my order →</button>
     </form>
+  </dialog>
 
-</dialog>
-
-
-<!-- ORDER SUCCESS POPUP -->
-<dialog class="success-dialog" id="successDialog">
-
+  <dialog id="successDialog" class="success-dialog">
     <div class="success-content">
-
-        <span class="success-icon">✳</span>
-
-        <p class="eyebrow">
-            ORDER CONFIRMED
-        </p>
-
-
-        <h2>
-            YOU'RE ALL <span>SET!</span>
-        </h2>
-
-
-        <p id="successMessage">
-            Your order has been placed.
-        </p>
-
-
-        <div class="order-number">
-
-            <span>ORDER NUMBER</span>
-
-            <strong id="orderNumber">
-                CFC-0000
-            </strong>
-
-        </div>
-
-
-        <p class="success-total">
-            Total: <strong id="successTotal">₹0.00</strong>
-        </p>
-
-
-        <button
-            class="checkout-button"
-            id="doneBtn"
-            type="button">
-
-            Done <span>✓</span>
-
-        </button>
-
+      <span class="success-icon">✓</span>
+      <p class="eyebrow">ORDER CONFIRMED</p>
+      <h2>That's a <span>wrap!</span></h2>
+      <p id="successMessage">Your order has been placed successfully.</p>
+      <div class="order-number">
+        <span>ORDER NUMBER</span>
+        <strong id="orderNumber"></strong>
+      </div>
+      <div class="success-total">
+        <span>Total paid</span>
+        <strong id="successTotal"></strong>
+      </div>
+      <button id="doneBtn" class="checkout-button">Done ✓</button>
     </div>
+  </dialog>
 
-</dialog>
+  <div id="toast" class="toast" role="status"></div>
 
 </body>
 </html>
